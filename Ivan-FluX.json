@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "07:32:27 PM 29-11-2026",
+    "Last update time": "07:34:26 PM 29-11-2026",
     "Live": "00",
     "Upcoming": "95",
     "Finish": "00",
@@ -2048,6 +2048,22 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rqtine63tt/out/v1/3c670fa866854b08ba181b2bc86a8249/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "28f3c2ecfc7dcaa8022f0ad16162f49d:8bc55933c092bbed4ea49c16fce9d1ec",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvnzzsyllw/out/v1/f7ba3e824c1d4d8190f7bf5cd5a7ee3c/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "36ac5f669a356e66bbaad5af379e03f1:957eaf3e473b33460819944501f0ea59",
+                    "tokenApi": ""
+                },
+                {
                     "title": "beIN ENGLISH FHD",
                     "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                     "logo": "",
@@ -2056,11 +2072,35 @@
                     "tokenApi": ""
                 },
                 {
+                    "title": "PEACOCK ES FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a7kkpzqq7w/out/v1/585dbdfcaa8e479b82e8d80aca895d35/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "553b5d766ec3ee145d958deb559332e2:4e9a004a64b20f2a5c3b8e9a7a8d7483",
+                    "tokenApi": ""
+                },
+                {
                     "title": "SPORT 1 CZ FHD",
                     "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
                     "logo": "",
                     "type": 0,
                     "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "PARAMOUNT+ HD",
+                    "link": "https://chatgpt.hereisman.net/playlist/61387/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.41/hls/DIIIIAAAAQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
                     "tokenApi": ""
                 }
             ]
@@ -2142,8 +2182,32 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "PEACOCK ENG FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tpns1yvlrb/out/v1/9d085d12e0d543a7ac61f3952596b74b/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "97aa59e6533ccb9e0c845f89c7f62d5b:7398f993c14ef74b98fd7e46dc9efcad",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FUBO SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rsfrqo6oze/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "12eb4ea08a023716d98c9e818278856c:c39a7fbd03854882fd43db018af6d816",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HD SERVER",
+                    "link": "https://chatgpt.hereisman.net/playlist/61392/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.59/hls/K888aaa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

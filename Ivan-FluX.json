@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:24:30 AM 30-11-2026",
+    "Last update time": "01:26:25 AM 30-11-2026",
     "Live": "00",
-    "Upcoming": "71",
+    "Upcoming": "74",
     "Finish": "00",
     "events": [
         {
@@ -3132,6 +3132,87 @@
                 "Status": "Upcoming",
                 "startTime": "2026/12/12 09:10:00 +0000",
                 "endTime": "2026/12/12 13:40:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6533,
+            "title": "Big Bash League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "HEA",
+                "teamB": "SIX",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+                "eventName": "Big Bash League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 08:15:00 +0000",
+                "endTime": "2026/12/15 12:45:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6534,
+            "title": "Big Bash League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "THU",
+                "teamB": "STR",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+                "eventName": "Big Bash League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 08:15:00 +0000",
+                "endTime": "2026/12/16 12:45:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6535,
+            "title": "One Day International",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "IND",
+                "teamB": "SL",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+                "eventName": "One Day International",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/13 08:30:00 +0000",
+                "endTime": "2026/12/13 13:00:00 +0000"
             },
             "channels_data": [
                 {

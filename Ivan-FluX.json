@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "03:14:25 PM 29-11-2026",
+    "Last update time": "03:16:25 PM 29-11-2026",
     "Live": "00",
     "Upcoming": "95",
     "Finish": "00",
@@ -489,22 +489,6 @@
                     "tokenApi": ""
                 },
                 {
-                    "title": "SonyLiv (Asia)",
-                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795814834~acl=/*~id=51782647347076923355059385508694~hmac=94940f6df206c8440c3f88f64b3df390c718b49c7862016462ed0b3b957e9a9e",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SonyLiv HD",
-                    "link": "https://sonymtmnew.akamaized.net/hls/live/2120299/Criclive2711/ENG/master.m3u8?hdnea=exp=1795814432~acl=/*~id=03028719362836718699102298873974~hmac=7d1de365584060b9fb2b8d7860123eb8cfbdb24d65c51eea8ca8cc6ce9f6f198",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
                     "title": "PTV SPORTS HD",
                     "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
                     "logo": "",
@@ -528,6 +512,46 @@
                         "request_body_type": "text",
                         "ip_api": "https://api.ipify.org/"
                     }
+                },
+                {
+                    "title": "SonyLiv (ENG)",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (HIN)",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (TAM)",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (TEL)",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (KAN)",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
                 }
             ]
         },

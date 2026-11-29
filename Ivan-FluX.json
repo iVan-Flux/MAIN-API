@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:04:26 PM 29-11-2026",
+    "Last update time": "10:06:27 PM 29-11-2026",
     "Live": "00",
     "Upcoming": "95",
     "Finish": "00",
@@ -2653,7 +2653,7 @@
                 },
                 {
                     "title": "HD SERVER",
-                    "link": "d",
+                    "link": "https://www.rtmpcdn.com/live/04fe9157-46ef-4162-9d7e-404cb253b2cc.m3u8",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2810,6 +2810,22 @@
                     "logo": "",
                     "type": 0,
                     "api": "ae431e76af3f0de2c11ccae9b89f5f7a:a7e96255385c68ed033cbf4ad9a06ca1",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HD SERVER",
+                    "link": "https://www.rtmpcdn.com/live/3b476262-b729-4ef2-8c8f-399552cdb1f9.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.41/hls/7IIIAAAAQQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
                     "tokenApi": ""
                 }
             ]

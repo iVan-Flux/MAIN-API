@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "07:16:25 PM 29-11-2026",
+    "Last update time": "07:18:24 PM 29-11-2026",
     "Live": "00",
     "Upcoming": "95",
     "Finish": "00",
@@ -3576,8 +3576,40 @@
             },
             "channels_data": [
                 {
-                    "title": "Ivan-FluX",
-                    "link": "https://fallback-video.ivan-fluxo.workers.dev/video/index.m3u8",
+                    "title": "PRIME VIDEO FHD+",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "c734d22a121ac699c79ffb89776f60a3:fb388870fb8cc69ad83155072a32adb2",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SONYLIV [ MULTIPLE COMMENTARY ]",
+                    "link": "https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/d7azpeh8wy/out/v1/ea476739635f4091920d39faf81217d9/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "c734d22a121ac699c79ffb89776f60a3:fb388870fb8cc69ad83155072a32adb2",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SONYLIV [ENGLISH]",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796002444~acl=/*~id=51909037647123752560230476447380~hmac=0e0a9d29ab932aa5a52cee15326b0021e13990241ff1bd784d20f43bb151473b",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SONYLIV [HINDI]",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796002444~acl=/*~id=51909037647123752560230476447380~hmac=0e0a9d29ab932aa5a52cee15326b0021e13990241ff1bd784d20f43bb151473b",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SONYLIV [BENGALI]",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive2911/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796002444~acl=/*~id=51909037647123752560230476447380~hmac=0e0a9d29ab932aa5a52cee15326b0021e13990241ff1bd784d20f43bb151473b",
                     "logo": "",
                     "type": 0,
                     "api": "",

@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "12:58:42 AM 03-12-2026",
+    "Last update time": "01:01:03 AM 03-12-2026",
     "Live": "00",
     "Upcoming": "86",
     "Finish": "00",
@@ -769,8 +769,8 @@
                 "eventName": "EPL GOAL RUSH",
                 "isHot": "0",
                 "Status": "Upcoming",
-                "startTime": "2026/11/21 15:00:00 +0000",
-                "endTime": "2026/11/21 17:20:00 +0000"
+                "startTime": "2026/12/02 19:30:00 +0000",
+                "endTime": "2026/12/03 00:30:00 +0000"
             },
             "channels_data": [
                 {
@@ -1781,8 +1781,32 @@
             },
             "channels_data": [
                 {
+                    "title": "FUBO SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d9pjraagpr/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "c9d710c63c2d1aa8d74ad033cf738a40:a26a62f05bd472a1509518666892d0be",
+                    "tokenApi": ""
+                },
+                {
                     "title": "SKY SPORTS EPL",
                     "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HD SERVER",
+                    "link": "https://chatgpt.hereisman.net/playlist/61658/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.44/hls/ooooA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -1851,8 +1875,32 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "FUBO SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/piqxil2msx/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "50fd949bc2c4da728257e2198a78d2ce:8ca9de2eab52e4d547b2a75e29165ee3",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "NOVA SPORTS FHD",
+                    "link": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "USA NETWORK HD",
+                    "link": "https://chatgpt.hereisman.net/playlist/61660/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.59/hls/ooooAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

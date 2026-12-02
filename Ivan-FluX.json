@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:24:32 AM 03-12-2026",
+    "Last update time": "01:26:29 AM 03-12-2026",
     "Live": "00",
     "Upcoming": "86",
     "Finish": "00",
@@ -2368,6 +2368,30 @@
                 "endTime": "2026/12/02 22:20:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vjysvnfoyi/out/v1/32c3210b32ea458cb51341fcd356b527/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "19a31d8a161639475f374e58b26778a4:9f7da000055b700355e1fcf8e59d32ba",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7oziqhty4n/out/v1/a42407f2125543ee985cdf77a4e5ae81/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "f3c79265213b2c9519dd9acc92945c05:2abee7d662875d1470221d731d1c80ff",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FUBO SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4h76grugjl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "02813c85b23398f936551e1980b1ba08:0be131323ab9b1d620fbd2189c5cc852",
+                    "tokenApi": ""
+                },
                 {
                     "title": "D SPORTS FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",

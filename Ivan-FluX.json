@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:46:30 AM 03-12-2026",
+    "Last update time": "01:48:30 AM 03-12-2026",
     "Live": "00",
     "Upcoming": "86",
     "Finish": "00",
@@ -2584,8 +2584,24 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "PEACOCK ENG FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed99zbgbo5/out/v1/f473619efde54d95bb1737146587c23f/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "56363388d14143c2bafa806d10a03a64:eedfc44c66b59ac590a93bf665f4f5cf",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FUBO SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qeoswmymcz/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "409619e43a1982a4a64d87af0008b6e7:0d0f5f67c86baf9bf7bdd1c45a60777a",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.55/hls/ppppaa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2662,8 +2678,24 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "PEACOCK ENG FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4fbzcibgim/out/v1/f07379ac9b3845388f602744a2915d2d/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "e0c50347631d6de34427e022ff1da835:17a783f7ce1b3ac6561c0a6699417e1c",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FUBO SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rpksv3lz9v/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "424ddbbc3792dbd8f3a2cbc6f8ab7aac:f222bf860759527eb55a74a4f03851b2",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.55/hls/ppppaaq.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

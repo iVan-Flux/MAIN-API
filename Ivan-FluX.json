@@ -3,11 +3,38 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:50:46 PM 04-12-2026",
+    "Last update time": "01:52:26 PM 04-12-2026",
     "Live": "00",
-    "Upcoming": "31",
+    "Upcoming": "23",
     "Finish": "00",
     "events": [
+        {
+            "id": 6535,
+            "title": "One Day International",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "IND",
+                "teamB": "SL",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+                "eventName": "One Day International",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/13 08:30:00 +0000",
+                "endTime": "2026/12/13 13:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
         {
             "id": 5481,
             "title": "One Day International",
@@ -253,6 +280,60 @@
                     "logo": "",
                     "type": 0,
                     "api": "d5859726f4804398b37aa6eb9d571a4f:11c43967054ad1765d919f854889912f",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6531,
+            "title": "Trans-Tasman Trophy",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "AUS",
+                "teamB": "NZ",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+                "eventName": "Trans-Tasman Trophy",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/09 02:20:00 +0000",
+                "endTime": "2026/12/09 06:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6532,
+            "title": "Big Bash League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "REN",
+                "teamB": "SCO",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
+                "eventName": "Big Bash League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/12 09:10:00 +0000",
+                "endTime": "2026/12/12 13:40:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
                     "tokenApi": ""
                 }
             ]
@@ -1057,60 +1138,6 @@
             ]
         },
         {
-            "id": 6531,
-            "title": "Trans-Tasman Trophy",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "AUS",
-                "teamB": "NZ",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-                "eventName": "Trans-Tasman Trophy",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/09 02:20:00 +0000",
-                "endTime": "2026/12/09 06:50:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6532,
-            "title": "Big Bash League",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "REN",
-                "teamB": "SCO",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187761/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-                "eventName": "Big Bash League",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/12 09:10:00 +0000",
-                "endTime": "2026/12/12 13:40:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
             "id": 6533,
             "title": "Big Bash League",
             "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
@@ -1152,281 +1179,6 @@
                 "Status": "Upcoming",
                 "startTime": "2026/12/16 08:15:00 +0000",
                 "endTime": "2026/12/16 12:45:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6535,
-            "title": "One Day International",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "IND",
-                "teamB": "SL",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
-                "eventName": "One Day International",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/13 08:30:00 +0000",
-                "endTime": "2026/12/13 13:00:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6670,
-            "title": "Liga MX, Apertura",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Monterrey",
-                "teamB": "Guadalajara",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/1932/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/1938/image",
-                "eventName": "Liga MX, Apertura",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/04 03:00:00 +0000",
-                "endTime": "2026/12/04 05:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "TUDN MEXICO FHD",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                    "logo": "",
-                    "type": 0,
-                    "api": "763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "CANAL+ 5 FHD",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                    "logo": "",
-                    "type": 0,
-                    "api": "d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SD SERVER",
-                    "link": "http://193.47.62.41/hls/MPMPMPAA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6674,
-            "title": "NBA",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-            "cat": "Basketball",
-            "eventInfo": {
-                "teamA": "Trail Blazers",
-                "teamB": "Jazz",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-                "eventName": "NBA",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/04 03:00:00 +0000",
-                "endTime": "2026/12/04 05:30:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "NBA HD",
-                    "link": "https://chatgpt.hereisman.net/playlist/61771/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SD SERVER",
-                    "link": "http://193.47.62.41/hls/MPMPMPAAQQQ.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6675,
-            "title": "Mens CWC Qualifiers Playoff",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "NEP",
-                "teamB": "ITA",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187772/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/417772/image",
-                "eventName": "Mens CWC Qualifiers Playoff",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/04 03:15:00 +0000",
-                "endTime": "2026/12/04 07:45:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6676,
-            "title": "Mens CWC Qualifiers Playoff",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "NAM",
-                "teamB": "UGA",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/199275/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/402381/image",
-                "eventName": "Mens CWC Qualifiers Playoff",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/04 03:15:00 +0000",
-                "endTime": "2026/12/04 07:45:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "PTV SPORTS HD",
-                    "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "PTV SPORTS SD",
-                    "link": "http://103.16.24.4:8083/4.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6677,
-            "title": "Mens CWC Qualifiers Playoff",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "ITA",
-                "teamB": "NAM",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/417772/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/199275/image",
-                "eventName": "Mens CWC Qualifiers Playoff",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/06 03:15:00 +0000",
-                "endTime": "2026/12/06 07:45:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6678,
-            "title": "Mens CWC Qualifiers Playoff",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "KUW",
-                "teamB": "CAN",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187773/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/189195/image",
-                "eventName": "Mens CWC Qualifiers Playoff",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/05 03:15:00 +0000",
-                "endTime": "2026/12/05 07:45:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6679,
-            "title": "Mens CWC Qualifiers Playoff",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "NEP",
-                "teamB": "UGA",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187772/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/402381/image",
-                "eventName": "Mens CWC Qualifiers Playoff",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/06 03:15:00 +0000",
-                "endTime": "2026/12/06 07:45:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6680,
-            "title": "Mens CWC Qualifiers Playoff",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "UAE",
-                "teamB": "JSY",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187771/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/199277/image",
-                "eventName": "Mens CWC Qualifiers Playoff",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/05 03:15:00 +0000",
-                "endTime": "2026/12/05 07:45:00 +0000"
             },
             "channels_data": [
                 {

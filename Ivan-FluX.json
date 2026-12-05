@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "09:48:28 AM 05-12-2026",
+    "Last update time": "09:50:44 AM 05-12-2026",
     "Live": "00",
-    "Upcoming": "102",
+    "Upcoming": "104",
     "Finish": "00",
     "events": [
         {
@@ -695,8 +695,8 @@
                 "eventName": "Friday Night SmackDown",
                 "isHot": "0",
                 "Status": "Upcoming",
-                "startTime": "2026/12/05 00:00:00 +0000",
-                "endTime": "2026/12/05 04:00:00 +0000"
+                "startTime": "2026/12/12 00:00:00 +0000",
+                "endTime": "2026/12/12 04:00:00 +0000"
             },
             "channels_data": [
                 {
@@ -3296,6 +3296,60 @@
                 "Status": "Upcoming",
                 "startTime": "2026/12/06 02:00:00 +0000",
                 "endTime": "2026/12/06 04:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6634,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Trail Blazers",
+                "teamB": "Grizzlies",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3415/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/06 03:00:00 +0000",
+                "endTime": "2026/12/06 05:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6635,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Pistons",
+                "teamB": "Celtics",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/06 00:30:00 +0000",
+                "endTime": "2026/12/06 03:00:00 +0000"
             },
             "channels_data": [
                 {

@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "08:04:29 PM 05-12-2026",
+    "Last update time": "08:06:26 PM 05-12-2026",
     "Live": "00",
     "Upcoming": "103",
     "Finish": "00",
@@ -1862,6 +1862,22 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xtqpfnhwgm/out/v1/1c4788811ddb4e44a7ed0983d74d6e8a/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "80d78fc967d76eed42b993ce417f83c1:c2481349157e44efb54d3cf409855a4b",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SKY SPORT DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3rm596wqdw/out/v1/9ba0ea722ef141b782c21d021ba45786/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e",
+                    "tokenApi": ""
+                },
+                {
                     "title": "PEACOCK ES FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w7t5cub6o9/out/v1/3220eb45bdb34b1e907d32677b5f5412/cenc.mpd",
                     "logo": "",
@@ -1998,6 +2014,30 @@
                 "endTime": "2026/12/05 16:50:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tcytfo0rha/out/v1/251c364741054258a7fb90cc7f7f322e/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "74be7394259e9ab795790353c23b80a0:77cfe0140f954613725ea67ce583f316",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SKY SPORT DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvs2xhdiej/out/v1/433bf6d117f7498bbec46459d95e4856/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "PEACOCK ES FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ftw30cx1pz/out/v1/dbe269ed2f664a3caa5092ce4266ab3c/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "3dd8623f74d78fe739233797027f7c57:af9fe5bae5eb31bebdd824697d2db38a",
+                    "tokenApi": ""
+                },
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.41/hls/Q555AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",

@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "08:58:26 AM 05-12-2026",
+    "Last update time": "09:01:05 AM 05-12-2026",
     "Live": "00",
     "Upcoming": "45",
     "Finish": "00",
@@ -1987,7 +1987,15 @@
             "channels_data": [
                 {
                     "title": "NBA HD",
-                    "link": "https://chatgpt.hereisman.net/playlist/9499416024/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "link": "https://chatgpt.hereisman.net/playlist/61834/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "NBA LIVE HD",
+                    "link": "https://chatgpt.hereisman.net/playlist/61833/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
                     "logo": "",
                     "type": 0,
                     "api": "",

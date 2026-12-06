@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "09:52:27 AM 06-12-2026",
+    "Last update time": "09:54:33 AM 06-12-2026",
     "Live": "00",
-    "Upcoming": "29",
+    "Upcoming": "30",
     "Finish": "00",
     "events": [
         {
@@ -1348,33 +1348,6 @@
             ]
         },
         {
-            "id": 6633,
-            "title": "A-League Men",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Wellington",
-                "teamB": "Adelaide United",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-                "eventName": "A-League Men",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/06 02:00:00 +0000",
-                "endTime": "2026/12/06 04:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "TNT SPORTS FHD",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0",
-                    "logo": "",
-                    "type": 0,
-                    "api": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
             "id": 6634,
             "title": "NBA",
             "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
@@ -1410,6 +1383,60 @@
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.50/hls/VRRRA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6638,
+            "title": "Trendyol Süper Lig",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Erzurumspor",
+                "teamB": "Kocaelispor",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/55603/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3065/image",
+                "eventName": "Trendyol Süper Lig",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/06 10:30:00 +0000",
+                "endTime": "2026/12/06 12:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6639,
+            "title": "VriendenLoterij Eredivisie",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Heerenveen",
+                "teamB": "Cambuur",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2964/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2970/image",
+                "eventName": "VriendenLoterij Eredivisie",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/06 11:15:00 +0000",
+                "endTime": "2026/12/06 13:35:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
                     "logo": "",
                     "type": 0,
                     "api": "",

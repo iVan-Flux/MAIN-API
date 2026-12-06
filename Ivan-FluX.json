@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "09:58:27 PM 06-12-2026",
+    "Last update time": "10:01:03 PM 06-12-2026",
     "Live": "00",
     "Upcoming": "94",
     "Finish": "00",
@@ -2788,6 +2788,22 @@
                 "endTime": "2026/12/06 18:50:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/raqzyrhhqt/out/v1/d542497e56d5482c9f0098d899df338b/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "64532bd81aa68f7b9e252e98a0672b95:b0b7f55ce45cc1f4e9d9979d276c7865",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "DAZN DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3wuzlluhyt/out/v1/5d6a727737e242c18ecb546f34aa260b/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "15dc19f9814dddc398eb1a692ea7e7a3:8350d07ca44c090a1c81e78968125ce1",
+                    "tokenApi": ""
+                },
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.55/hls/SGGGGA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",

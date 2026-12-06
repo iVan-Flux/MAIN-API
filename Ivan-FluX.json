@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:26:24 PM 06-12-2026",
+    "Last update time": "10:28:26 PM 06-12-2026",
     "Live": "00",
-    "Upcoming": "94",
+    "Upcoming": "93",
     "Finish": "00",
     "events": [
         {
@@ -2917,33 +2917,6 @@
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.50/hls/JJJJAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6672,
-            "title": "MLS",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Charlotte",
-                "teamB": "Cincinnati",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/404108/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/215167/image",
-                "eventName": "MLS",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/06 17:00:00 +0000",
-                "endTime": "2026/12/06 19:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
                     "logo": "",
                     "type": 0,
                     "api": "",

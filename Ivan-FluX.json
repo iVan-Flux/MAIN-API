@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:06:26 AM 09-12-2026",
+    "Last update time": "01:08:25 AM 09-12-2026",
     "Live": "00",
     "Upcoming": "72",
     "Finish": "00",
@@ -929,10 +929,18 @@
             "channels_data": [
                 {
                     "title": "PARAMOUNT+ FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dfwewesw54/out/v1/522359f03dd5411fa96d4fb84375f0df/cenc.mpd",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c4djd6sfyw/out/v1/e7ec32030e0d4b8fb8317f5084edf5bf/cenc.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "629217a2952c541bed541053bebb6e79:78329d9e16fd79edd93ff9f7f9c758e8",
+                    "api": "c71ed9daf738e478e8b6588f04cdc470:08ac58461b4cff54d23d1d7b33d5c351",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "DAZN DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vdplt03uni/out/v1/4512af5d176d4730a93ac584ee89f620/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "8d7a2e2335c9aad3c31d11fc718f1cb3:c100c8a32a2f65ef50bf0e6225728186",
                     "tokenApi": ""
                 },
                 {
@@ -2582,8 +2590,24 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/catqnkma2g/out/v1/5e1635b6920d480587a732749dc2d5af/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "d4eb980cf988e3076116e7ed60451606:aaf7ffa1f6880bccf701f4ad8c35365a",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HD SERVER",
+                    "link": "https://chatgpt.hereisman.net/playlist/62133/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.50/hls/PPPPA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:20:47 AM 09-12-2026",
+    "Last update time": "01:22:29 AM 09-12-2026",
     "Live": "00",
     "Upcoming": "72",
     "Finish": "00",
@@ -2693,8 +2693,32 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2dpztxu41a/out/v1/dd8bf3de162b49d9a223311038ac888a/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "8c89029c7bdf27d5fcb54fc2245017e3:93d6952efbbbe09c24040a6fe2ddec8b",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "DAZN DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdkqtdm0xz/out/v1/f81b5d2bed6f4e34a88e8997cc64a841/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "a528b9e4fc87ece33b927e0c6725a315:eef9a76314d81d46783d6cd231b68a60",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HD SERVER",
+                    "link": "https://chatgpt.hereisman.net/playlist/62131/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (Asia)",
+                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120305/footlive0812/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2771,6 +2795,14 @@
                     "tokenApi": ""
                 },
                 {
+                    "title": "DAZN DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evyiynnkpu/out/v1/b7a38f1f3d054e7a917072b76c3e61af/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "ac98bf65ab13c63ea3e30f77145d6076:0b03a318b2177469786bca2df6c56095",
+                    "tokenApi": ""
+                },
+                {
                     "title": "CBS SPORTS FHD",
                     "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
                     "logo": "",
@@ -2781,6 +2813,14 @@
                 {
                     "title": "HD SERVER",
                     "link": "https://chatgpt.hereisman.net/playlist/62134/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (Asia)",
+                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/Footlive0812/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c4d2c635304df96450bf25f750ef94a6-1796758464512",
                     "logo": "",
                     "type": 0,
                     "api": "",

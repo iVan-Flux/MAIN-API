@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:32:34 AM 09-12-2026",
+    "Last update time": "01:34:24 AM 09-12-2026",
     "Live": "00",
     "Upcoming": "72",
     "Finish": "00",
@@ -2543,11 +2543,27 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bunlbkpqpp/out/v1/d3d6f98918364f9384f6e50bf20c7b2d/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "65291352d820745b62afe459dc93fbd1:ab8892691887310e612d22fcc14f1c90",
+                    "tokenApi": ""
+                },
+                {
                     "title": "PARAMOUNT+ FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eg0zsho8ni/out/v1/9c3ffc9b630b49f1b5b53be42d15325d/cenc.mpd",
                     "logo": "",
                     "type": 0,
                     "api": "e249c09de17f39af2b615e79871199d2:c556b79fd98631e859f992ea1a2cc255",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "DAZN DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eaalqwzavi/out/v1/37a55a1c4bab42879a70ae14a253fc6c/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "3b5c8eb29ed911c1283ce4b7460e2f8a:b7e8fe03e27c547fb7ab20886425429d",
                     "tokenApi": ""
                 },
                 {
@@ -2910,6 +2926,14 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0w7a4lxs7/out/v1/22ddf4822c244d91825a3b89a09d7d3b/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "6d30aa36dcf5b479e2523453ee2171c1:a7c373055edf5ecceb8b7786e2243c41",
+                    "tokenApi": ""
+                },
+                {
                     "title": "PARAMOUNT+ FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/catqnkma2g/out/v1/5e1635b6920d480587a732749dc2d5af/cenc.mpd",
                     "logo": "",
@@ -2923,6 +2947,14 @@
                     "logo": "",
                     "type": 0,
                     "api": "516a3fbff87c160195aefa6bd93ca824:2c3757b97b1a2321cf4a2b4e48b083d9",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "VIX Español FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ifenaukygu/out/v1/8ccf7b91d6c3409b991d48150e65c0e4/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "5f8b44d778649a1851837b07db133e34:9faf87e8a90269b056104ef5f9e8ce96",
                     "tokenApi": ""
                 },
                 {

@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "06:32:35 PM 09-12-2026",
+    "Last update time": "06:34:26 PM 09-12-2026",
     "Live": "00",
     "Upcoming": "66",
     "Finish": "00",
@@ -1610,6 +1610,14 @@
                 "endTime": "2026/12/09 15:20:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "SonyLiv PRIME FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886",
+                    "tokenApi": ""
+                },
                 {
                     "title": "TNT SPORTS FHD",
                     "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0",

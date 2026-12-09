@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:16:27 AM 10-12-2026",
+    "Last update time": "01:18:26 AM 10-12-2026",
     "Live": "00",
     "Upcoming": "65",
     "Finish": "00",
@@ -2487,6 +2487,14 @@
                     "tokenApi": ""
                 },
                 {
+                    "title": "PRIME VIDEO [MULTI COMMENTRY] FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "2845dee7930217818725f619b062e097:2683acd746a2e36108f0512f99e10073",
+                    "tokenApi": ""
+                },
+                {
                     "title": "TNT SPORTS FHD",
                     "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
                     "logo": "",
@@ -2779,6 +2787,14 @@
                     "tokenApi": ""
                 },
                 {
+                    "title": "PRIME VIDEO FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "905acb0184b8a648f19cab59bfee26f7:5e48fe14a08f71b2da9e262097be3d32",
+                    "tokenApi": ""
+                },
+                {
                     "title": "HD SERVER",
                     "link": "https://hdl4.hzzdkj.cn/live/61669063.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
@@ -2789,6 +2805,14 @@
                 {
                     "title": "LOW QUALITY",
                     "link": "http://193.47.62.55/hls/SZSZSZA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SONYLIV [ASIA]",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2037142/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2846,6 +2870,22 @@
                     "logo": "",
                     "type": 0,
                     "api": "8027a97831f3dde84bd3de9c7c926aea:e5403f33e883d340f9fa78a866e416dc",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "PRIME VIDEO FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "4a9a512d01e43a600b987f7dc589ee65:56948107ffeb2f5e83911fab300a1309",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SONYLIV [ASIA]",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive0912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796888064~acl=/*~id=54433421022119369163275431186306~hmac=b7ebcce3092b0899c439733227f2a70833d35db25b6456c538d948a06276673d",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
                     "tokenApi": ""
                 }
             ]

@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "09:04:26 AM 09-12-2026",
+    "Last update time": "09:06:27 AM 09-12-2026",
     "Live": "00",
-    "Upcoming": "55",
+    "Upcoming": "66",
     "Finish": "00",
     "events": [
         {
@@ -2259,6 +2259,303 @@
                 "Status": "Upcoming",
                 "startTime": "2026/12/09 20:00:00 +0000",
                 "endTime": "2026/12/09 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6801,
+            "title": "UEFA Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "PSV",
+                "teamB": "Atlético Madrid",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2836/image",
+                "eventName": "UEFA Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/09 20:00:00 +0000",
+                "endTime": "2026/12/09 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6802,
+            "title": "UEFA Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "LASK",
+                "teamB": "Fenerbahçe",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2058/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3052/image",
+                "eventName": "UEFA Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/09 20:00:00 +0000",
+                "endTime": "2026/12/09 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6803,
+            "title": "UEFA Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Lens",
+                "teamB": "Bodø/Glimt",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1648/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/656/image",
+                "eventName": "UEFA Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/09 20:00:00 +0000",
+                "endTime": "2026/12/09 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6804,
+            "title": "Championship",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Southampton",
+                "teamB": "Burnley",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/45/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/6/image",
+                "eventName": "Championship",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/09 20:00:00 +0000",
+                "endTime": "2026/12/09 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6805,
+            "title": "LaLiga 2",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Castellón",
+                "teamB": "Eibar",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/5067/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2839/image",
+                "eventName": "LaLiga 2",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/09 20:00:00 +0000",
+                "endTime": "2026/12/09 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6806,
+            "title": "LaLiga 2",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Andorra",
+                "teamB": "Mallorca",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/324871/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
+                "eventName": "LaLiga 2",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/09 20:00:00 +0000",
+                "endTime": "2026/12/09 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6807,
+            "title": "LaLiga 2",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Granada",
+                "teamB": "Tenerife",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2822/image",
+                "eventName": "LaLiga 2",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/09 20:00:00 +0000",
+                "endTime": "2026/12/09 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6808,
+            "title": "International Friendly Games",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/851/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Peru",
+                "teamB": "Panama",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4790/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/5164/image",
+                "eventName": "International Friendly Games",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/09 23:00:00 +0000",
+                "endTime": "2026/12/10 01:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6809,
+            "title": "Saudi Pro League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Abha",
+                "teamB": "Al-Riyadh",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/168090/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/168088/image",
+                "eventName": "Saudi Pro League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 12:30:00 +0000",
+                "endTime": "2026/12/10 14:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6810,
+            "title": "U17 World Championship",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Spain U17",
+                "teamB": "Senegal U17",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/22479/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/323076/image",
+                "eventName": "U17 World Championship",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 13:30:00 +0000",
+                "endTime": "2026/12/10 15:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6811,
+            "title": "ASEAN Club Championship",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Công An Hà Nội",
+                "teamB": "Svay Rieng",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/193616/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/153474/image",
+                "eventName": "ASEAN Club Championship",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 12:30:00 +0000",
+                "endTime": "2026/12/10 14:50:00 +0000"
             },
             "channels_data": [
                 {

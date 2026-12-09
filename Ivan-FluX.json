@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:26:27 AM 10-12-2026",
+    "Last update time": "01:28:30 AM 10-12-2026",
     "Live": "00",
     "Upcoming": "65",
     "Finish": "00",
@@ -2618,6 +2618,14 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8sle6uci1v/out/v1/fba42dc9d6f64f46b86fe888e4062db8/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "1ddcb9f85ab85bc99d116344dae21f9c:2d2679cc1722cbb4f6f7d793ad5ef394",
+                    "tokenApi": ""
+                },
+                {
                     "title": "PARAMOUNT+ FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ypdn2nfa/out/v1/0eb3478adebd44799a63bfbcd308579a/cenc.mpd",
                     "logo": "",
@@ -2701,6 +2709,14 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c8qexdbvby/out/v1/259f6f74390645ba8c395fc7eea303bd/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "9247542da5df4dd8215ad793d7c07388:512d60c902580d25086b92370c2c249e",
+                    "tokenApi": ""
+                },
+                {
                     "title": "PARAMOUNT+ FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ycpmhwq0g5/out/v1/1650d7fb9ceb4e53ad807820ffc422ba/cenc.mpd",
                     "logo": "",
@@ -2714,6 +2730,14 @@
                     "logo": "",
                     "type": 0,
                     "api": "1de5e5852be6f4d1b6ee99fb1c45d424:25ff5c234e054f38de004913a4795c06",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "DAZN DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a41ulnf0yb/out/v1/1eaded952d2a4bfebe135a2e30202c26/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "881118c7a8020e00416e3473fa1f4eab:2181ef5890773f578a42f09edbde7419",
                     "tokenApi": ""
                 },
                 {
@@ -2751,6 +2775,14 @@
                 {
                     "title": "LOW QUALITY",
                     "link": "http://193.47.62.44/hls/SZSZSZAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SONYLIV [ASIA]",
+                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/Footlive0912/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=8c778586fa74e55aa8301b2b2fbdeab5-1796844863333",
                     "logo": "",
                     "type": 0,
                     "api": "",

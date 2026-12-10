@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:40:50 AM 11-12-2026",
+    "Last update time": "01:42:31 AM 11-12-2026",
     "Live": "00",
     "Upcoming": "91",
     "Finish": "00",
@@ -2938,8 +2938,32 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6yqh4wlf9i/out/v1/d5ad7c77ae884b8ba477f3752040fca2/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "1a7b7e3dcd648f065777d172768fa4aa:2436f6d63f36d70686a6ae66770d525e",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zrkvcfwyxu/out/v1/7d5c01e1f6cd4b2bb9cc4d284a25d92e/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "d5ec97da87bea00a1f475f479745a300:e01d18999cfb21e8249800252e04f627",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.50/hls/DYYY.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (Asia)",
+                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -3035,6 +3059,14 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/91gtdaoilw/out/v1/2491f6790a224b3fb4da5efa929e6c01/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "bffe2bf9735f24b4d832c512b72a631b:c89294b98e2ab4626fd6c2cbf6006d79",
+                    "tokenApi": ""
+                },
+                {
                     "title": "PARAMOUNT+ FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/euq4rznonc/out/v1/61af3e33bfe040a8a7b88df070a3f70e/cenc.mpd",
                     "logo": "",
@@ -3045,6 +3077,14 @@
                 {
                     "title": "LOW QUALITY",
                     "link": "http://193.47.62.44/hls/JFFFAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (Asia)",
+                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2118673/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -3382,8 +3422,16 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zvxv5npdkc/out/v1/396df291459b46999b8a821988510e93/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "8f5abeaedf4bf6d5c0255b4ebe570bed:2a3c78b87c0b8693cc4caa56832b373b",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.55/hls/QZZZAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

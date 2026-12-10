@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:14:25 AM 10-12-2026",
+    "Last update time": "10:16:35 AM 10-12-2026",
     "Live": "00",
-    "Upcoming": "39",
+    "Upcoming": "76",
     "Finish": "00",
     "events": [
         {
@@ -1867,6 +1867,1005 @@
                 "Status": "Upcoming",
                 "startTime": "2026/12/10 15:30:00 +0000",
                 "endTime": "2026/12/10 17:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6821,
+            "title": "Saudi Pro League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Diriyah",
+                "teamB": "Al-Fayha",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/853574/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+                "eventName": "Saudi Pro League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:30:00 +0000",
+                "endTime": "2026/12/10 19:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6822,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Ararat-Armenia",
+                "teamB": "NEC",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/262229/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2962/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6823,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Omonia",
+                "teamB": "Celtic",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3395/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6824,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Celje",
+                "teamB": "Olympiacos",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2413/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3245/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6825,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "H. Be'er Sheva",
+                "teamB": "Juventus",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/5202/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2687/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6826,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Marseille",
+                "teamB": "Celta",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1641/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2821/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6827,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Jagiellonia",
+                "teamB": "Crystal Palace",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/7691/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6828,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "AZ",
+                "teamB": "Sturm",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2950/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2051/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6829,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Anderlecht",
+                "teamB": "Hoffenheim",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2900/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6830,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Rennes",
+                "teamB": "Dinamo",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1658/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2032/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6831,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "København",
+                "teamB": "Lugano",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1284/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2443/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6832,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Riga",
+                "teamB": "Atalanta",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/162368/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2686/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6833,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Brann",
+                "teamB": "Braga",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1159/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6834,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Iberia",
+                "teamB": "Crvena zvezda",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/116312/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/5149/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6835,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Lincoln RI",
+                "teamB": "Midtjylland",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/126304/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1289/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6836,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Freiburg",
+                "teamB": "Panathinaikos",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3248/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6837,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Trabzonspor",
+                "teamB": "Jablonec",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2205/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6838,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "KuPS",
+                "teamB": "CSKA Sofia",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2244/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3275/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6839,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Getafe",
+                "teamB": "Inter",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2859/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/37946/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 17:45:00 +0000",
+                "endTime": "2026/12/10 20:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6840,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Milan",
+                "teamB": "Sunderland",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2692/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6841,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Leverkusen",
+                "teamB": "Beşiktaş",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2681/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6842,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Bournemouth",
+                "teamB": "Viktoria Plzeň",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/60/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4502/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6843,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Benfica",
+                "teamB": "OFI",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3006/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3241/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6844,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "RB Salzburg",
+                "teamB": "Sparta Praha",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2046/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2218/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6845,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Real Sociedad",
+                "teamB": "Torreense",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/25787/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6846,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Lech",
+                "teamB": "Ferencváros",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3121/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1925/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6847,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Levski Sofia",
+                "teamB": "Lillestrøm",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3273/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/664/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6848,
+            "title": "UEFA Europa League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Lyon",
+                "teamB": "USG",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1649/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4860/image",
+                "eventName": "UEFA Europa League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6849,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Brighton",
+                "teamB": "Monaco",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/30/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1653/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6850,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "AGF",
+                "teamB": "Twente",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1291/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6851,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Hearts",
+                "teamB": "Borac",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2353/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/5235/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6852,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Hajduk",
+                "teamB": "Nordsjælland",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2036/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1292/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6853,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Egnatia",
+                "teamB": "Kauno Žalgiris",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/264619/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/80741/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6854,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Thun",
+                "teamB": "Gent",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2454/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2903/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6855,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Mjällby",
+                "teamB": "Pafos",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1783/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/171626/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6856,
+            "title": "UEFA Conference League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Sint-Truiden",
+                "teamB": "Ajax",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2895/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2953/image",
+                "eventName": "UEFA Conference League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 6857,
+            "title": "League One",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Leicester",
+                "teamB": "Sheffield Wed",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/31/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/12/image",
+                "eventName": "League One",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/10 20:00:00 +0000",
+                "endTime": "2026/12/10 22:20:00 +0000"
             },
             "channels_data": [
                 {

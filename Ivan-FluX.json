@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "11:40:46 PM 10-12-2026",
+    "Last update time": "11:42:31 PM 10-12-2026",
     "Live": "00",
     "Upcoming": "91",
     "Finish": "00",
@@ -1974,6 +1974,14 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pkqbu7lj9t/out/v1/6a77abc7ceb64546a0fa25d24d579c70/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "fbf2ebf1db4f7391782314aca80e3f33:b8d60da1054d323aca72b8206b45d9cf",
+                    "tokenApi": ""
+                },
+                {
                     "title": "PARAMOUNT+ FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jif2gv4wq2/out/v1/b6fccea654b8426c800f2a19579e1e2a/cenc.mpd",
                     "logo": "",
@@ -1984,6 +1992,14 @@
                 {
                     "title": "LOW QUALITY",
                     "link": "http://193.47.62.41/hls/GIIIA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (Asia)",
+                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=565c919e34b8105a8f3cac55992760cc-1796924063011",
                     "logo": "",
                     "type": 0,
                     "api": "",

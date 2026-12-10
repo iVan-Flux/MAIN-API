@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "11:31:16 PM 10-12-2026",
+    "Last update time": "11:32:34 PM 10-12-2026",
     "Live": "00",
     "Upcoming": "91",
     "Finish": "00",
@@ -2602,6 +2602,14 @@
                 "endTime": "2026/12/10 20:05:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/afbq50ce9i/out/v1/f7363b1eab3b4512ad471769a3b8f4b2/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "bd88349044a26f8f7431b7d8f8ee3d3e:f78a684fcbb70ddb876d13d53d1dbf32",
+                    "tokenApi": ""
+                },
                 {
                     "title": "PARAMOUNT+ FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/79ma9rm0qu/out/v1/405fe435acf74ed59404f98e9758b944/cenc.mpd",

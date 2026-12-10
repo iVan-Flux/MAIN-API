@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "11:10:48 PM 10-12-2026",
+    "Last update time": "11:12:30 PM 10-12-2026",
     "Live": "00",
     "Upcoming": "91",
     "Finish": "00",
@@ -1043,27 +1043,35 @@
         },
         {
             "id": 3255,
-            "title": "UCL Golazo Show",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+            "title": "UEFA Europa League Simulcast",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
             "cat": "Football",
             "eventInfo": {
                 "teamA": "The Golazo Show",
                 "teamB": "The Golazo Show",
-                "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-                "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-                "eventName": "UCL Golazo Show",
+                "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+                "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+                "eventName": "UEFA Europa League Simulcast",
                 "isHot": "0",
                 "Status": "Upcoming",
-                "startTime": "2026/12/09 20:00:00 +0000",
-                "endTime": "2026/12/09 22:00:00 +0000"
+                "startTime": "2026/12/10 18:00:00 +0000",
+                "endTime": "2026/12/10 22:00:00 +0000"
             },
             "channels_data": [
                 {
                     "title": "PARAMOUNT+ FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpmb5w78lp/out/v1/462dddc1023c42a0924a6a5e220bda66/cenc.mpd",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wd4ymk3xxm/out/v1/9a5fe2d2c61a481e86ace627aa315a1a/cenc.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "af44a480db9c0618e2b7ed2bf600969a:c6255473a2417ba1ef18bacbae623004",
+                    "api": "b052d86f0b709dc4dc1a02e21601f96a:8a378bf82646c815a8dd95543975b613",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "PARAMOUNT+ ALT",
+                    "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wd4ymk3xxm/out/v1/9a5fe2d2c61a481e86ace627aa315a1a/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "b052d86f0b709dc4dc1a02e21601f96a:8a378bf82646c815a8dd95543975b613",
                     "tokenApi": ""
                 },
                 {
@@ -2371,8 +2379,16 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/79ma9rm0qu/out/v1/405fe435acf74ed59404f98e9758b944/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "095f0ce80820dff7cc40475d9d13e38a:f7122ac990f124bc087e2e27a70723e8",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.55/hls/NFFFFAAAQQAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

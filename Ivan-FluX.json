@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "11:02:30 PM 11-12-2026",
+    "Last update time": "11:04:38 PM 11-12-2026",
     "Live": "00",
     "Upcoming": "60",
     "Finish": "00",
@@ -1798,6 +1798,14 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzfkbei4ah/out/v1/00ed26db8566411d8d5563402b147529/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "4b548d906f1411e2e1ee7331e2420e2e:0c6a7bc61ea230b74716013a6c50508a",
+                    "tokenApi": ""
+                },
+                {
                     "title": "FOX SOCCER+ HD",
                     "link": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
                     "logo": "",
@@ -1806,7 +1814,7 @@
                     "tokenApi": ""
                 },
                 {
-                    "title": "SPORT ITALIAN FHD",
+                    "title": "SPORT ITALIA FHD",
                     "link": "https://wp5-s-anp31323132-live-ch-prod.prod.cdn.dmdsdp.com/live/disk1/SV09724/stb-dash-fhd-avc/SV09724.mpd",
                     "logo": "",
                     "type": 0,

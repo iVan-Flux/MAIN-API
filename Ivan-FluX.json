@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "11:01:07 PM 12-12-2026",
+    "Last update time": "11:02:28 PM 12-12-2026",
     "Live": "00",
     "Upcoming": "87",
     "Finish": "00",
@@ -2434,6 +2434,22 @@
                 "endTime": "2026/12/12 19:50:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ozvrbxiz7g/out/v1/803d5d8c62414d57b457bbfd5d2d8445/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "6647b4262a9eb9767e8453f1b1fb384b:d9bf57f5e036d5d43556966640d5e69e",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SKY BUNDESLIGA FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1/0865f52bcc8243f48d25d5f1e7b5fd37/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "28c270de72ed2ffab8b477c2f3d35c61:dfe35a85f9ba6326a2f9f8514bac99b8",
+                    "tokenApi": ""
+                },
                 {
                     "title": "SKY TOP EVENT FHD",
                     "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",

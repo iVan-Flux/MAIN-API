@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "06:08:26 PM 12-12-2026",
+    "Last update time": "06:10:51 PM 12-12-2026",
     "Live": "00",
     "Upcoming": "119",
     "Finish": "00",
@@ -1757,6 +1757,14 @@
             },
             "channels_data": [
                 {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6ucnlusqwv/out/v1/fdbba945976c4e4da622030903ba79ef/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "e3b264e625faf55fba4b35f27bb031fd:b8b903092f3d68912b45c2f0f3b18bb6",
+                    "tokenApi": ""
+                },
+                {
                     "title": "beIN ENGLISH FHD",
                     "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
                     "logo": "",
@@ -1993,6 +2001,14 @@
                 "endTime": "2026/12/12 14:50:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i63c3zys2b/out/v1/a55d5276ddc04ff69aa3e430a0411c9e/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "933bcfd7c8c37cccbd027e4cb268c93a:eeed1e1e1f84675e9210448810ab641d",
+                    "tokenApi": ""
+                },
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.44/hls/JYYYAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",

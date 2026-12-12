@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "03:12:27 PM 12-12-2026",
+    "Last update time": "03:14:25 PM 12-12-2026",
     "Live": "00",
     "Upcoming": "119",
     "Finish": "00",
@@ -361,6 +361,38 @@
             },
             "channels_data": [
                 {
+                    "title": "WILLOW FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oxxff1lt22/out/v1/3794397295e0486f98b7ce66a4d597e3/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "9bd1714b7ba5e830fbc516f6d98e52bb:9808694db3201698aede050a5318d384",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FANCODE FHD",
+                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                    "logo": "",
+                    "type": 0,
+                    "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "WILLOW ALT",
+                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/oxxff1lt22/out/v1/3794397295e0486f98b7ce66a4d597e3/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "9bd1714b7ba5e830fbc516f6d98e52bb:9808694db3201698aede050a5318d384",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "EUROSPORTS FHD",
+                    "link": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
+                    "tokenApi": ""
+                },
+                {
                     "title": "TAPMAD FHD",
                     "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
                     "logo": "",
@@ -466,6 +498,14 @@
                     "tokenApi": ""
                 },
                 {
+                    "title": "PRIME VIDEO FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xkv4b28uc6/out/v1/6bddb3a3196140bc800addfbaaecc046/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "7cd419c242bf6215cd6e83c98a608e7f:31808649515951925a518201ac074106",
+                    "tokenApi": ""
+                },
+                {
                     "title": "WILLOW ALT",
                     "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9epv04igpq/out/v1/e1e1db689e4945d78117bc6d963e99ed/cenc.mpd",
                     "logo": "",
@@ -483,15 +523,15 @@
                 },
                 {
                     "title": "WILLOW2 FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzro3gwpzk/out/v1/32e8a2249059433b9a21a0ed2736cdc0/cenc.mpd",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wy82xqkbrh/out/v1/b817332e3db94cce977f5378827d8c9f/cenc.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "c473887bddb7ddc3006774dd6c01b2d2:73dc0813618f7dd6bae38319462bc798",
+                    "api": "4aee74c472cc55866aef7fef0841ede6:3b2e530a5ce261cc07c5138715cfa653",
                     "tokenApi": ""
                 },
                 {
                     "title": "SonyLiv (Asia)",
-                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/criclive1212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=aac279f020900a27d355b5eb9b96fa10-1797050063711",
+                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/criclive1212/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=68559394b5d9034aaed3d2a57d1fab71-1797064463760",
                     "logo": "",
                     "type": 0,
                     "api": "",

@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:14:34 AM 13-12-2026",
+    "Last update time": "01:16:27 AM 13-12-2026",
     "Live": "00",
     "Upcoming": "85",
     "Finish": "00",
@@ -2714,8 +2714,16 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "DAZN AQ",
+                    "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v4ri0nilxx/out/v1/25ba7828f8a344c1a4d0406c7362d546/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "26232b58325bc48d18931b6c97113971:15b55cbaaad78028ceaed1b6bda4b6c0",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "Sd link",
+                    "link": "http://193.47.62.41/hls/YFFFAAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "07:34:26 AM 12-12-2026",
+    "Last update time": "07:36:35 AM 12-12-2026",
     "Live": "00",
     "Upcoming": "60",
     "Finish": "00",
@@ -890,6 +890,14 @@
             },
             "channels_data": [
                 {
+                    "title": "USA TV FHD",
+                    "link": "https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f",
+                    "tokenApi": ""
+                },
+                {
                     "title": "SMACK HD",
                     "link": "https://chatgpt.hereisman.net/playlist/61171/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net",
                     "logo": "",
@@ -914,11 +922,11 @@
                     "tokenApi": ""
                 },
                 {
-                    "title": "USA TV",
-                    "link": "https://g001-sle-us-cmaf-prd-ak.pcdn03.cssott.com/Content/CMAF_OS1-CTR-4s-v2/Live/channel(12010340-12010340-4445585a62764)/master_2hr.mpd",
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.44/hls/kyyyA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
-                    "api": "58551b13211b37d5b325d67e5c6cabef:3b4c3f8b4236fc57d66cdb54a606fe41",
+                    "api": "",
                     "tokenApi": ""
                 }
             ]

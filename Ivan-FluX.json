@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "03:32:28 AM 13-12-2026",
+    "Last update time": "03:34:29 AM 13-12-2026",
     "Live": "00",
     "Upcoming": "85",
     "Finish": "00",
@@ -3792,12 +3792,55 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "SERVER 1",
+                    "link": "",
                     "logo": "",
                     "type": 0,
                     "api": "",
-                    "tokenApi": ""
+                    "tokenApi": {
+                        "url": "",
+                        "api": "https://watchthematch.online/embed/aHR0cHM6Ly9zcG9ydHNlbWJlZC5zdG9yZS9uYmEvd2l6YXJkcy5odG1s",
+                        "type": "embed",
+                        "link_key": "playback_url",
+                        "default_string": "N8x7Y%m+6n",
+                        "request_type": "get",
+                        "request_body_type": "text",
+                        "ip_api": "https://api.ipify.org/"
+                    }
+                },
+                {
+                    "title": "SERVER 2",
+                    "link": "",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": {
+                        "url": "",
+                        "api": "https://taifood-blog.asia/embed/nba/2026-12-12/cha-wsh",
+                        "type": "embed",
+                        "link_key": "playback_url",
+                        "default_string": "N8x7Y%m+6n",
+                        "request_type": "get",
+                        "request_body_type": "text",
+                        "ip_api": "https://api.ipify.org/"
+                    }
+                },
+                {
+                    "title": "SERVER 3",
+                    "link": "",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": {
+                        "url": "",
+                        "api": "https://taifood-blog.asia/embed/nba/2026-12-12/cha-wsh_540p",
+                        "type": "embed",
+                        "link_key": "playback_url",
+                        "default_string": "N8x7Y%m+6n",
+                        "request_type": "get",
+                        "request_body_type": "text",
+                        "ip_api": "https://api.ipify.org/"
+                    }
                 }
             ]
         },
@@ -3835,6 +3878,14 @@
                     "tokenApi": ""
                 },
                 {
+                    "title": "NBA TV HD",
+                    "link": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
                     "title": "SERVER 1",
                     "link": "",
                     "logo": "",
@@ -3842,7 +3893,7 @@
                     "api": "",
                     "tokenApi": {
                         "url": "",
-                        "api": "https://sportsembed.store/nba/grizzlies.html",
+                        "api": "https://watchthematch.online/embed/aHR0cHM6Ly9zcG9ydHNlbWJlZC5zdG9yZS9uYmEvZ3JpenpsaWVzLmh0bWw",
                         "type": "embed",
                         "link_key": "playback_url",
                         "default_string": "N8x7Y%m+6n",
@@ -3925,14 +3976,6 @@
                     "logo": "",
                     "type": 0,
                     "api": "84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "NBA TV HD",
-                    "link": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
                     "tokenApi": ""
                 },
                 {

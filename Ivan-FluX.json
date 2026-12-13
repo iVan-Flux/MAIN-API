@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "02:20:40 AM 14-12-2026",
+    "Last update time": "02:22:34 AM 14-12-2026",
     "Live": "00",
-    "Upcoming": "73",
+    "Upcoming": "72",
     "Finish": "00",
     "events": [
         {
@@ -108,97 +108,6 @@
                 {
                     "title": "FANCODE (IND)",
                     "link": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 5481,
-            "title": "T20 International",
-            "image": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "SA",
-                "teamB": "BAN",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
-                "eventName": "T20 International",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/13 16:00:00 +0000",
-                "endTime": "2026/12/13 21:00:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "WILLOW FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n0827x1ry3/out/v1/5a547a7439c442ec90023d690894da9c/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "f8c211f758f7b049586e2b9a7e960e6f:102065b427d2eac7de2e97cbaaf376b1",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "FANCODE FHD",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                    "logo": "",
-                    "type": 0,
-                    "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "WILLOW ALT",
-                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/n0827x1ry3/out/v1/5a547a7439c442ec90023d690894da9c/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "f8c211f758f7b049586e2b9a7e960e6f:102065b427d2eac7de2e97cbaaf376b1",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SKY CRICKET FHD",
-                    "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "A SPORTS HD",
-                    "link": "https://live.msnetworks.net/a-sports/master.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "T SPORTS HD",
-                    "link": "https://spchx.bondsplive.site/167590/logosp.webp?&e=.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "T SPORTS HD",
-                    "link": "http://103.209.196.22:84/feed1001/index.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "TAMASHA FHD",
-                    "link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SD SERVER",
-                    "link": "http://193.47.62.44/hls/JVVV.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2821,6 +2730,14 @@
                     "type": 0,
                     "api": "",
                     "tokenApi": ""
+                },
+                {
+                    "title": "SD SERVER+",
+                    "link": "https://ddy3-cf.sbbol1011play.sbs/auth%3Dd1abab837cdcc1b4a71c7b48cfe79ad3e6c60a81c77d40246b380294ce45a8b2644d116bc9a2a260bf87f5cd6a4b4dbdd3b66a0bdbf94807143e33310a1975ee792355f6dd5a3b46b38f6a98a25770411cd0156fa3b3c0619be9b6033d3bb6de91c345e127596190be981b23ea8a6f620d8e922ba427d2bf3849a9d7e1cea260663905df746e6c996dcd13fca3ebecf31c68213702996689dbe2a09b2f1485f58031bf43842ade18bb1c0dc6db2c57feee4abe5db8a30366a9f0638202305cc5a693de60fcd28a73d3001bd5dc4aab9e%26cid%3D5BUVw3f3eml39N5W_qaHv261005%26_v%3D2%26_r%3DIKI7Fu%26_vis%3De53c67a829f10cd7575c8ab3ea4e3aa64fa409685fe299cdd2846c46b18a6a2b%26_vvs%3D18ae5e5a1f09ab887ac8e2477f4b80da9a0b50c26c769988e455056ddf45f414%26_vas%3D7da2c99bc95086bae990cdb39d2658bf4322b5f0a9d914cbe4623ca9c9ac7d8d/app/c459861.m3u8|user-agent=Mozilla/5.0 (Linux; Android 16; RMX5090 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/153.0.8010.39 Mobile Safari/537.36&referer=https://ppdd20.playaindg12.xyz/",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
                 }
             ]
         },
@@ -3219,8 +3136,16 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "HD SERVER",
+                    "link": "https://chatgpt.hereisman.net/playlist/62569/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LIVE SERVER",
+                    "link": "https://chatgpt.hereisman.net/playlist/62568/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
                     "logo": "",
                     "type": 0,
                     "api": "",

@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "06:54:25 PM 13-12-2026",
+    "Last update time": "06:56:27 PM 13-12-2026",
     "Live": "00",
     "Upcoming": "102",
     "Finish": "00",
@@ -2236,6 +2236,14 @@
                 "endTime": "2026/12/13 14:50:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xiergfeqym/out/v1/be461b2085a047328738fbf1277d1b5a/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "134e59ffb583a55a64c2bf5ccbe9144d:64c7fb1610a8f54857f1e83cbea60d0c",
+                    "tokenApi": ""
+                },
                 {
                     "title": "SKY BUNDESLIGA FHD",
                     "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",

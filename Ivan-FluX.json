@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:44:36 PM 13-12-2026",
+    "Last update time": "01:46:27 PM 13-12-2026",
     "Live": "00",
     "Upcoming": "103",
     "Finish": "00",
@@ -25,6 +25,14 @@
                 "endTime": "2026/12/13 17:30:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "WILLOW FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
+                    "tokenApi": ""
+                },
                 {
                     "title": "TNT SPORTS 2",
                     "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|user-agent=Mozilla/5.0",

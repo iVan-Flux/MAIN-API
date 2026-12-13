@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "12:01:05 AM 14-12-2026",
+    "Last update time": "12:02:26 AM 14-12-2026",
     "Live": "00",
     "Upcoming": "73",
     "Finish": "00",
@@ -2284,11 +2284,27 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qy9l01qxbx/out/v1/9e80b3ba16d64d3e866cf4d83761747d/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "9206c69f6ccbb1b1d6938057a8d79988:576e26a82c2db2deef5f30c5372ca0e3",
+                    "tokenApi": ""
+                },
+                {
                     "title": "beIN ENGLISH FHD",
                     "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
                     "logo": "",
                     "type": 0,
                     "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "DAZN DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uvrycrv6t5/out/v1/5961fba121c24df2bb2494a23dd76523/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "d90a57910a58a8145a379e8befd4d5f2:ddb9601bb6c30523d0c3e21a3e5e8005",
                     "tokenApi": ""
                 },
                 {

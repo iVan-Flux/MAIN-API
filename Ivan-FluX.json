@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "11:40:46 AM 14-12-2026",
+    "Last update time": "11:42:29 AM 14-12-2026",
     "Live": "00",
-    "Upcoming": "28",
+    "Upcoming": "32",
     "Finish": "00",
     "events": [
         {
@@ -1593,6 +1593,114 @@
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.44/hls/K111AAQQQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7036,
+            "title": "Serie A",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Atalanta",
+                "teamB": "Genoa",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2686/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2713/image",
+                "eventName": "Serie A",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/14 17:30:00 +0000",
+                "endTime": "2026/12/14 19:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7037,
+            "title": "Serie A",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Juventus",
+                "teamB": "Monza",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2687/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2729/image",
+                "eventName": "Serie A",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/14 19:45:00 +0000",
+                "endTime": "2026/12/14 22:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7038,
+            "title": "Trendyol Süper Lig",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Gaziantep",
+                "teamB": "Beşiktaş",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/5138/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3050/image",
+                "eventName": "Trendyol Süper Lig",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/14 17:00:00 +0000",
+                "endTime": "2026/12/14 19:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7039,
+            "title": "Premier League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Hull",
+                "teamB": "Tottenham",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/96/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/33/image",
+                "eventName": "Premier League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/14 20:00:00 +0000",
+                "endTime": "2026/12/14 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
                     "logo": "",
                     "type": 0,
                     "api": "",

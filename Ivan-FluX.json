@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:22:26 AM 14-12-2026",
+    "Last update time": "10:24:23 AM 14-12-2026",
     "Live": "00",
     "Upcoming": "28",
     "Finish": "00",
@@ -474,18 +474,10 @@
             "channels_data": [
                 {
                     "title": "WILLOW FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "WILLOW ALT",
-                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnejacyhu2/out/v1/e223c14e22c948368031143a8232f0b9/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "b1ce622f57aa08981a0f5af227038bb2:424a5f0cfa1876d9304f7fce6751b469",
+                    "api": "f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45",
                     "tokenApi": ""
                 },
                 {
@@ -497,8 +489,16 @@
                     "tokenApi": ""
                 },
                 {
+                    "title": "WILLOW ALT",
+                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bzajfrfrqp/out/v1/e67f9a6f987441a69551089ef7481e7c/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "f1f656241daf94e6535469aebe1ab72d:1061ff7a77af855579694c198817da45",
+                    "tokenApi": ""
+                },
+                {
                     "title": "SonyLiv (Asia)",
-                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094589/criclive1312/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=eb1d559ffd567878d9dc735d7d4c92a8-1797136464577",
+                    "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120304/criclive1412/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=f15151bb744c6cede59dcd6d500d667f-1797222862383",
                     "logo": "",
                     "type": 0,
                     "api": "",

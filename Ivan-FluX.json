@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "03:26:31 PM 14-12-2026",
+    "Last update time": "03:28:26 PM 14-12-2026",
     "Live": "00",
-    "Upcoming": "50",
+    "Upcoming": "61",
     "Finish": "00",
     "events": [
         {
@@ -2182,6 +2182,303 @@
                 "Status": "Upcoming",
                 "startTime": "2026/12/15 17:30:00 +0000",
                 "endTime": "2026/12/15 19:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7058,
+            "title": "Copa del Rey",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Zamora",
+                "teamB": "Real Betis",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/24379/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
+                "eventName": "Copa del Rey",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 18:00:00 +0000",
+                "endTime": "2026/12/15 20:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7059,
+            "title": "Copa del Rey",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Europa",
+                "teamB": "Málaga",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/135672/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
+                "eventName": "Copa del Rey",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 18:00:00 +0000",
+                "endTime": "2026/12/15 20:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7060,
+            "title": "League One",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Doncaster",
+                "teamB": "Oxford Utd",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/84/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/95/image",
+                "eventName": "League One",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 19:45:00 +0000",
+                "endTime": "2026/12/15 22:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7061,
+            "title": "League One",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Barnsley",
+                "teamB": "MK Dons",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/23/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4/image",
+                "eventName": "League One",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 19:45:00 +0000",
+                "endTime": "2026/12/15 22:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7062,
+            "title": "League One",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Peterborough Utd",
+                "teamB": "Notts County",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/54/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/56/image",
+                "eventName": "League One",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 19:45:00 +0000",
+                "endTime": "2026/12/15 22:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7063,
+            "title": "League Two",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/25/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Colchester",
+                "teamB": "Port Vale",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/66/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/55/image",
+                "eventName": "League Two",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 19:45:00 +0000",
+                "endTime": "2026/12/15 22:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7064,
+            "title": "Copa del Rey",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Real Zaragoza",
+                "teamB": "Barcelona",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2815/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+                "eventName": "Copa del Rey",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 20:00:00 +0000",
+                "endTime": "2026/12/15 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7065,
+            "title": "Copa del Rey",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Cartagena",
+                "teamB": "Sevilla",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/24329/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
+                "eventName": "Copa del Rey",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 20:00:00 +0000",
+                "endTime": "2026/12/15 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7066,
+            "title": "Copa del Rey",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Antequera",
+                "teamB": "Villarreal",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/24323/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2819/image",
+                "eventName": "Copa del Rey",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 20:00:00 +0000",
+                "endTime": "2026/12/15 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7067,
+            "title": "Coppa Italia",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Bologna",
+                "teamB": "Palermo",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2685/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2715/image",
+                "eventName": "Coppa Italia",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 20:00:00 +0000",
+                "endTime": "2026/12/15 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7068,
+            "title": "EFL Cup",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Man City",
+                "teamB": "Bradford",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/17/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/22/image",
+                "eventName": "EFL Cup",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/15 20:00:00 +0000",
+                "endTime": "2026/12/15 22:20:00 +0000"
             },
             "channels_data": [
                 {

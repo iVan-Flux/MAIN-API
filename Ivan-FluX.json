@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:24:26 PM 15-12-2026",
+    "Last update time": "10:26:29 PM 15-12-2026",
     "Live": "00",
-    "Upcoming": "42",
+    "Upcoming": "43",
     "Finish": "00",
     "events": [
         {
@@ -382,65 +382,6 @@
                         "request_body_type": "text",
                         "ip_api": "https://api.ipify.org/"
                     }
-                }
-            ]
-        },
-        {
-            "id": 6533,
-            "title": "Big Bash League",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "HEA",
-                "teamB": "SIX",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/187764/image",
-                "eventName": "Big Bash League",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/15 08:15:00 +0000",
-                "endTime": "2026/12/15 12:45:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "WILLOW FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SKY CRICKET FHD",
-                    "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "WILLOW ALT",
-                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "TAPMAD FHD",
-                    "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "TEN SPORTS HD",
-                    "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
                 }
             ]
         },
@@ -2007,6 +1948,60 @@
                 "Status": "Upcoming",
                 "startTime": "2026/12/15 20:00:00 +0000",
                 "endTime": "2026/12/15 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7069,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Trail Blazers",
+                "teamB": "Nuggets",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 04:00:00 +0000",
+                "endTime": "2026/12/16 06:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7070,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Cavaliers",
+                "teamB": "Spurs",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3432/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 01:00:00 +0000",
+                "endTime": "2026/12/16 03:30:00 +0000"
             },
             "channels_data": [
                 {

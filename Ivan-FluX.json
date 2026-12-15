@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "12:46:26 AM 16-12-2026",
+    "Last update time": "12:48:27 AM 16-12-2026",
     "Live": "00",
-    "Upcoming": "44",
+    "Upcoming": "45",
     "Finish": "00",
     "events": [
         {
@@ -2149,6 +2149,33 @@
                     "logo": "",
                     "type": 0,
                     "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7073,
+            "title": "IPL Auction 2027",
+            "image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/HERO-16X9/en-US._UR1920,1080_SX1080_FMjpg_.jpeg",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "IPL Auction 2027",
+                "teamB": "IPL Auction 2027",
+                "teamAFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/HERO-16X9/en-US._UR1920,1080_SX1080_FMjpg_.jpeg",
+                "teamBFlag": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/HERO-16X9/en-US._UR1920,1080_SX1080_FMjpg_.jpeg",
+                "eventName": "IPL Auction 2027",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 07:00:00 +0000",
+                "endTime": "  +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "ok",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
                     "tokenApi": ""
                 }
             ]

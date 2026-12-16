@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:52:26 AM 16-12-2026",
+    "Last update time": "10:54:24 AM 16-12-2026",
     "Live": "00",
     "Upcoming": "30",
     "Finish": "00",
@@ -1728,6 +1728,22 @@
                 "endTime": "  +0000"
             },
             "channels_data": [
+                {
+                    "title": "WILLOW FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "WILLOW ALT",
+                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7",
+                    "tokenApi": ""
+                },
                 {
                     "title": "HOTSTAR HIN (IND)",
                     "link": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd|Cookie=hdntl=exp=1797435264~acl=%2f*~id=fa30de8744d2374ca225ecc67ab62472~data=hdntl~hmac=b425615e6e5cc6d3653ab4d64ffe2beeb1ad1c7cd2db6c204ba0d65a4a98ff49&User-Agent=Virat&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",

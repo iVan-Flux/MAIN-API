@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:38:29 AM 17-12-2026",
+    "Last update time": "01:40:45 AM 17-12-2026",
     "Live": "00",
     "Upcoming": "73",
     "Finish": "00",
@@ -1303,19 +1303,19 @@
         },
         {
             "id": 3255,
-            "title": "UEFA Europa League Simulcast",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+            "title": "UCL Golazo Show",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
             "cat": "Football",
             "eventInfo": {
                 "teamA": "The Golazo Show",
                 "teamB": "The Golazo Show",
                 "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
                 "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
-                "eventName": "UEFA Europa League Simulcast",
+                "eventName": "UCL Golazo Show",
                 "isHot": "0",
                 "Status": "Upcoming",
-                "startTime": "2026/12/10 18:00:00 +0000",
-                "endTime": "2026/12/10 22:00:00 +0000"
+                "startTime": "2026/12/16 20:00:00 +0000",
+                "endTime": "2026/12/16 22:00:00 +0000"
             },
             "channels_data": [
                 {
@@ -2545,6 +2545,14 @@
             },
             "channels_data": [
                 {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a8foawrzue/out/v1/caaeca5423a44b73bf98d454bd96d287/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "b5cda5c2a4a34d16d094a9050a416c3f:07996e339d5260ec633f43c6ecfb91fd",
+                    "tokenApi": ""
+                },
+                {
                     "title": "LOW QUALITY",
                     "link": "http://193.47.62.43/hls/IPPPQQ.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
                     "logo": "",
@@ -2889,8 +2897,16 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "HD SERVER",
+                    "link": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8?|Referer=https://xlz.domainkqt.cc/",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.43/hls/GRRRAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2916,8 +2932,16 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "HD SERVER",
+                    "link": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?|Referer=https://xlz.domainkqt.cc/",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LOW QUALITY",
+                    "link": "http://193.47.62.43/hls/GRRRA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

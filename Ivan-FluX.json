@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:42:28 PM 16-12-2026",
+    "Last update time": "01:44:27 PM 16-12-2026",
     "Live": "00",
     "Upcoming": "28",
     "Finish": "00",
@@ -22,15 +22,15 @@
                 "isHot": "0",
                 "Status": "Upcoming",
                 "startTime": "2026/12/16 08:30:00 +0000",
-                "endTime": "2026/12/16 17:30:00 +0000"
+                "endTime": "2026/12/16 18:00:00 +0000"
             },
             "channels_data": [
                 {
                     "title": "WILLOW FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903",
+                    "api": "9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060",
                     "tokenApi": ""
                 },
                 {
@@ -43,18 +43,10 @@
                 },
                 {
                     "title": "WILLOW ALT",
-                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
+                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/j8xib6juxt/out/v1/8995dda87c3a4e4cbd276c8bf3388b12/cenc.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SKY CRICKET FHD",
-                    "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
+                    "api": "9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060",
                     "tokenApi": ""
                 },
                 {
@@ -74,8 +66,40 @@
                     "tokenApi": ""
                 },
                 {
-                    "title": "HOTSTAR (IND)",
-                    "link": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd|cookie=hdntl=exp=1796888864~acl=%2f*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&drmScheme=clearkey&drmLicense=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f",
+                    "title": "HOTSTAR HIN (IND)",
+                    "link": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?|cookie=hdntl=exp=1797235748~acl=%2f*~id=fdf31febdb0717736323f8f0b542aab3~data=hdntl~hmac=6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
+                    "logo": "",
+                    "type": 0,
+                    "api": "effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HOTSTAR ENG (IND)",
+                    "link": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?|Cookie=hdntl=exp=1797235748~acl=%2f*~id=fdf31febdb0717736323f8f0b542aab3~data=hdntl~hmac=6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
+                    "logo": "",
+                    "type": 0,
+                    "api": "14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "JIO HOTSTAR (IND)",
+                    "link": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8|Cookie=hdntl=exp=1797187456~acl=%2f*~id=7160a7e9d807ba8dfa72390d3ef66705~data=hdntl~hmac=2236c00dc923280d29d4385d64b544f3be66a3fa0d241395bfbe38442c326640&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "STAR SPORTS (IND)",
+                    "link": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd?|Cookie=%5F%5Fhdnea%5F%5F=st=1797146736~exp=1797168336~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=9c2a805ff21e33eee916fdc81a9e1b7009033fec77bb6737578d5927698cbf96&drmScheme=clearkey&drmLicense=8e48435ba038548299ee73fef998535d:b89d18e54ad2b5576c27c3259db19a3e,5b50f11a09a15275b5742ef2d6e001e0:9b9ce35c8d91340939031aba5e433991",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FANCODE (IND)",
+                    "link": "https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
                     "logo": "",
                     "type": 0,
                     "api": "",

@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:58:37 PM 16-12-2026",
+    "Last update time": "02:01:03 PM 16-12-2026",
     "Live": "00",
-    "Upcoming": "28",
+    "Upcoming": "48",
     "Finish": "00",
     "events": [
         {
@@ -1717,6 +1717,546 @@
                     "logo": "",
                     "type": 0,
                     "api": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7074,
+            "title": "ASEAN Club Championship",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Manila Digger ",
+                "teamB": "Buriram",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/512469/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/34218/image",
+                "eventName": "ASEAN Club Championship",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 11:00:00 +0000",
+                "endTime": "2026/12/16 13:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7075,
+            "title": "ASEAN Club Championship",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Công An HCMC",
+                "teamB": "Kuching",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/33120/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/338334/image",
+                "eventName": "ASEAN Club Championship",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 11:00:00 +0000",
+                "endTime": "2026/12/16 13:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7076,
+            "title": "ASEAN Club Championship",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Borneo",
+                "teamB": "Ratchaburi",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/189945/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/85743/image",
+                "eventName": "ASEAN Club Championship",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 12:00:00 +0000",
+                "endTime": "2026/12/16 14:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7077,
+            "title": "Saudi Pro League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Al-Fateh",
+                "teamB": "Al-Kholood",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/56023/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/269199/image",
+                "eventName": "Saudi Pro League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 14:30:00 +0000",
+                "endTime": "2026/12/16 16:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7078,
+            "title": "Saudi Pro League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Al-Shabab",
+                "teamB": "Neom",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/34313/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/530631/image",
+                "eventName": "Saudi Pro League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 14:45:00 +0000",
+                "endTime": "2026/12/16 17:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7079,
+            "title": "Taça de Portugal",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Gil Vicente",
+                "teamB": "Braga",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3010/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+                "eventName": "Taça de Portugal",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 15:00:00 +0000",
+                "endTime": "2026/12/16 17:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7080,
+            "title": "FIFA Intercontinental Cup",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "PSG",
+                "teamB": "Sundowns",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1644/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/7665/image",
+                "eventName": "FIFA Intercontinental Cup",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 16:00:00 +0000",
+                "endTime": "2026/12/16 18:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7081,
+            "title": "Saudi Pro League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Al-Fayha",
+                "teamB": "Al-Nassr",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/168094/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+                "eventName": "Saudi Pro League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 16:00:00 +0000",
+                "endTime": "2026/12/16 18:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7082,
+            "title": "Copa del Rey",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Castellón",
+                "teamB": "Albacete",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/5067/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+                "eventName": "Copa del Rey",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 18:00:00 +0000",
+                "endTime": "2026/12/16 20:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7083,
+            "title": "Copa del Rey",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Girona",
+                "teamB": "Alavés",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/24264/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2885/image",
+                "eventName": "Copa del Rey",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 18:00:00 +0000",
+                "endTime": "2026/12/16 20:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7084,
+            "title": "Copa del Rey",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Reus",
+                "teamB": "Real Sociedad",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/486292/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2824/image",
+                "eventName": "Copa del Rey",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 18:00:00 +0000",
+                "endTime": "2026/12/16 20:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7085,
+            "title": "EFL Cup",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Crystal Palace",
+                "teamB": "Sunderland",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/7/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/41/image",
+                "eventName": "EFL Cup",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 19:30:00 +0000",
+                "endTime": "2026/12/16 21:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7086,
+            "title": "EFL Cup",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Liverpool",
+                "teamB": "Bournemouth",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/44/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/60/image",
+                "eventName": "EFL Cup",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 20:00:00 +0000",
+                "endTime": "2026/12/16 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7087,
+            "title": "UEFA Women's Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Bayern",
+                "teamB": "FC Barcelona",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/5543/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/77889/image",
+                "eventName": "UEFA Women's Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 20:00:00 +0000",
+                "endTime": "2026/12/16 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7088,
+            "title": "UEFA Women's Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Roma",
+                "teamB": "Real Madrid",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/301414/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/305051/image",
+                "eventName": "UEFA Women's Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 20:00:00 +0000",
+                "endTime": "2026/12/16 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7089,
+            "title": "UEFA Women's Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Man City",
+                "teamB": "Austria Wien",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/142658/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/229911/image",
+                "eventName": "UEFA Women's Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 20:00:00 +0000",
+                "endTime": "2026/12/16 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7090,
+            "title": "UEFA Women's Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Inter",
+                "teamB": "Arsenal",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/325685/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
+                "eventName": "UEFA Women's Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 20:00:00 +0000",
+                "endTime": "2026/12/16 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7091,
+            "title": "UEFA Women's Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "OH Leuven",
+                "teamB": "Chelsea",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/178246/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/66768/image",
+                "eventName": "UEFA Women's Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 20:00:00 +0000",
+                "endTime": "2026/12/16 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7092,
+            "title": "UEFA Women's Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "PSG",
+                "teamB": "Juventus",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/55505/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/269824/image",
+                "eventName": "UEFA Women's Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 20:00:00 +0000",
+                "endTime": "2026/12/16 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7093,
+            "title": "UEFA Women's Champions League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "HB Køge",
+                "teamB": "Benfica",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/333128/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/297853/image",
+                "eventName": "UEFA Women's Champions League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/16 20:00:00 +0000",
+                "endTime": "2026/12/16 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
                     "tokenApi": ""
                 }
             ]

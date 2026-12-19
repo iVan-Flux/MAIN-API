@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "05:38:31 PM 19-12-2026",
+    "Last update time": "05:40:48 PM 19-12-2026",
     "Live": "00",
     "Upcoming": "113",
     "Finish": "00",
@@ -625,34 +625,18 @@
             "channels_data": [
                 {
                     "title": "WILLOW FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SKY CRICKET FHD",
-                    "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
+                    "api": "83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
                     "tokenApi": ""
                 },
                 {
                     "title": "WILLOW ALT",
-                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/i8vysxy0ic/out/v1/06ca19c5652c4e71b48ef52b3cadb3ab/cenc.mpd",
+                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "51c613a7b3e5a4e6cf9ff5133c492db2:3d316c332b31bdcd70a27125199b5903",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "A SPORTS HD",
-                    "link": "https://live.msnetworks.net/a-sports/master.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
+                    "api": "83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
                     "tokenApi": ""
                 },
                 {
@@ -664,19 +648,19 @@
                     "tokenApi": ""
                 },
                 {
-                    "title": "WILLOW2 HD",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+                    "title": "SKY CRICKET FHD",
+                    "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|user-agent=Mozilla",
                     "logo": "",
                     "type": 0,
-                    "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+                    "api": "",
                     "tokenApi": ""
                 },
                 {
-                    "title": "WILLOW2 ALT",
-                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+                    "title": "A SPORTS HD",
+                    "link": "https://live.msnetworks.net/a-sports/master.m3u8",
                     "logo": "",
                     "type": 0,
-                    "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+                    "api": "",
                     "tokenApi": ""
                 },
                 {
@@ -1979,8 +1963,16 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "SKY BUNDESLIGA FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5khejitbfa/out/v1/cd1b46757d9741bfbf3edbc84a179f39/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "eb5d2d0b9a495fd6d6e3564017b4114c:e6c14d3d9c6b4f3933991cb90324f1da",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.41/hls/J555AAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

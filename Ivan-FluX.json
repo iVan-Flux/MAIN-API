@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "06:18:27 PM 19-12-2026",
+    "Last update time": "06:20:50 PM 19-12-2026",
     "Live": "00",
     "Upcoming": "112",
     "Finish": "00",
@@ -2097,6 +2097,22 @@
             },
             "channels_data": [
                 {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fhqpzqwz97/out/v1/b41e193854074486921bf0cce7c941f2/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "5f069e6eb5f58c9562b201e9ca4960eb:f9ddfb01f765fdb0cdcd55fbf8a79047",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q6uh45n2rx/out/v1/c55ca4c9ba8b4719aeb63882a386a0f0/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "ce0b1bb1797ab852d1d801e91d796a14:997cbca32c901f497901b42b4d225d5d",
+                    "tokenApi": ""
+                },
+                {
                     "title": "CBS SPORTS FHD",
                     "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
                     "logo": "",
@@ -2106,7 +2122,7 @@
                 },
                 {
                     "title": "SD SERVER",
-                    "link": "u",
+                    "link": "http://193.47.62.59/hls/NNNN.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2213,6 +2229,14 @@
             },
             "channels_data": [
                 {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kayyhpamdg/out/v1/76a3834081f14930aeb20b871b3fed36/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "2554a8fb71a7015a9adee1ca88ab91e5:4e817d476c113bcd5ab73a37cd4ea50b",
+                    "tokenApi": ""
+                },
+                {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.59/hls/NNNNAAA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
                     "logo": "",
@@ -2240,6 +2264,14 @@
             },
             "channels_data": [
                 {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oqkp2wzmje/out/v1/fc3ff095cc514d3f80f44b96fe2af2ae/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "e4edcb94518ed1d32fd1fea196bcfb76:3ecf68f579724ac5b74defc723494527",
+                    "tokenApi": ""
+                },
+                {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.44/hls/GTTTA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
@@ -2266,6 +2298,14 @@
                 "endTime": "2026/12/19 15:05:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/reoev8m4cg/out/v1/82a35f78bcfd4419a61061be6a1b0121/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "3088b98eaebb53279264b334f207e90d:92cf88d7b1faabae7824cccfc25b3e99",
+                    "tokenApi": ""
+                },
                 {
                     "title": "SKY SPORTS EPL",
                     "link": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",

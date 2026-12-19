@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:50:47 AM 19-12-2026",
+    "Last update time": "10:52:28 AM 19-12-2026",
     "Live": "00",
-    "Upcoming": "33",
+    "Upcoming": "30",
     "Finish": "00",
     "events": [
         {
@@ -1754,95 +1754,6 @@
                     "logo": "",
                     "type": 0,
                     "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7164,
-            "title": "MLS",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Vancouver",
-                "teamB": "New England",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/22010/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
-                "eventName": "MLS",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/19 02:00:00 +0000",
-                "endTime": "2026/12/19 04:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "TSN SPORTS 1",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                    "logo": "",
-                    "type": 0,
-                    "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "TSN SPORTS 5",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                    "logo": "",
-                    "type": 0,
-                    "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7179,
-            "title": "NCAA Division FBS",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-            "cat": "American football",
-            "eventInfo": {
-                "teamA": "BYU",
-                "teamB": "Indiana",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/4330/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/4375/image",
-                "eventName": "NCAA Division FBS",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/19 01:00:00 +0000",
-                "endTime": "2026/12/19 04:00:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "TSN SPORTS FHD",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                    "logo": "",
-                    "type": 0,
-                    "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7180,
-            "title": "NHL",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-            "cat": "Hockey",
-            "eventInfo": {
-                "teamA": "Canucks",
-                "teamB": "Sharks",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/3696/image",
-                "eventName": "NHL",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/20 03:00:00 +0000",
-                "endTime": "  +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
                     "tokenApi": ""
                 }
             ]

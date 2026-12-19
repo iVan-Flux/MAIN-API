@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:58:30 AM 19-12-2026",
+    "Last update time": "11:01:05 AM 19-12-2026",
     "Live": "00",
-    "Upcoming": "80",
+    "Upcoming": "113",
     "Finish": "00",
     "events": [
         {
@@ -3096,6 +3096,897 @@
                 "Status": "Upcoming",
                 "startTime": "2026/12/20 08:00:00 +0000",
                 "endTime": "2026/12/20 10:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7214,
+            "title": "Trendyol Süper Lig",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Gençlerbirliği",
+                "teamB": "Çorum",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/7802/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/77629/image",
+                "eventName": "Trendyol Süper Lig",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 10:30:00 +0000",
+                "endTime": "2026/12/20 12:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7215,
+            "title": "Serie A",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Fiorentina",
+                "teamB": "Bologna",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2693/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2685/image",
+                "eventName": "Serie A",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 11:30:00 +0000",
+                "endTime": "2026/12/20 13:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7216,
+            "title": "VriendenLoterij Eredivisie",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "NEC",
+                "teamB": "ADO",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2962/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
+                "eventName": "VriendenLoterij Eredivisie",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 11:15:00 +0000",
+                "endTime": "2026/12/20 13:35:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7217,
+            "title": "Scottish Premiership",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Aberdeen",
+                "teamB": "Celtic",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2355/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2352/image",
+                "eventName": "Scottish Premiership",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 12:00:00 +0000",
+                "endTime": "2026/12/20 14:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7218,
+            "title": "Women's Super League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Man City",
+                "teamB": "Everton",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/142658/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/36704/image",
+                "eventName": "Women's Super League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 12:00:00 +0000",
+                "endTime": "2026/12/20 14:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7219,
+            "title": "Women's Super League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Charlton",
+                "teamB": "Arsenal",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/234203/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/26243/image",
+                "eventName": "Women's Super League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 12:00:00 +0000",
+                "endTime": "2026/12/20 14:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7220,
+            "title": "2. Bundesliga",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Darmstadt",
+                "teamB": "Fürth",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2576/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2551/image",
+                "eventName": "2. Bundesliga",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 12:30:00 +0000",
+                "endTime": "2026/12/20 14:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7221,
+            "title": "2. Bundesliga",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Hannover",
+                "teamB": "Kaiserslautern",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2541/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2675/image",
+                "eventName": "2. Bundesliga",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 12:30:00 +0000",
+                "endTime": "2026/12/20 14:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7222,
+            "title": "2. Bundesliga",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Heidenheim",
+                "teamB": "Braunschweig",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/5885/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2557/image",
+                "eventName": "2. Bundesliga",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 12:30:00 +0000",
+                "endTime": "2026/12/20 14:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7223,
+            "title": "LaLiga",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Rayo Vallecano",
+                "teamB": "Málaga",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2818/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
+                "eventName": "LaLiga",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:00:00 +0000",
+                "endTime": "2026/12/20 15:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7224,
+            "title": "LaLiga 2",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Albacete",
+                "teamB": "Mallorca",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2848/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2826/image",
+                "eventName": "LaLiga 2",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:00:00 +0000",
+                "endTime": "2026/12/20 15:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7225,
+            "title": "Trendyol Süper Lig",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Samsunspor",
+                "teamB": "Gaziantep",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3053/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/5138/image",
+                "eventName": "Trendyol Süper Lig",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:00:00 +0000",
+                "endTime": "2026/12/20 15:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7226,
+            "title": "VriendenLoterij Eredivisie",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Feyenoord",
+                "teamB": "Twente",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2959/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2955/image",
+                "eventName": "VriendenLoterij Eredivisie",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:30:00 +0000",
+                "endTime": "2026/12/20 15:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7227,
+            "title": "VriendenLoterij Eredivisie",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Cambuur",
+                "teamB": "Groningen",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2970/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2951/image",
+                "eventName": "VriendenLoterij Eredivisie",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:30:00 +0000",
+                "endTime": "2026/12/20 15:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7228,
+            "title": "Coupe de France",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Castanet-Tolosan",
+                "teamB": "Marseille",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/398294/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
+                "eventName": "Coupe de France",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:45:00 +0000",
+                "endTime": "2026/12/20 16:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7229,
+            "title": "Coupe de France",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Valenciennes",
+                "teamB": "Lille",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/5061/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1643/image",
+                "eventName": "Coupe de France",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:45:00 +0000",
+                "endTime": "2026/12/20 16:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7230,
+            "title": "Coupe de France",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Paris",
+                "teamB": "Sochaux",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/6070/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1657/image",
+                "eventName": "Coupe de France",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:45:00 +0000",
+                "endTime": "2026/12/20 16:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7231,
+            "title": "Coupe de France",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Lyon",
+                "teamB": "Nancy",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1649/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1675/image",
+                "eventName": "Coupe de France",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:45:00 +0000",
+                "endTime": "2026/12/20 16:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7232,
+            "title": "Coupe de France",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Sablé",
+                "teamB": "Rennes",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/59812/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1658/image",
+                "eventName": "Coupe de France",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 13:45:00 +0000",
+                "endTime": "2026/12/20 16:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7233,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Mavericks",
+                "teamB": "Bulls",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3409/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 01:00:00 +0000",
+                "endTime": "2026/12/20 03:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7234,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Nuggets",
+                "teamB": "Lakers",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3417/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3427/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 02:00:00 +0000",
+                "endTime": "2026/12/20 04:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7235,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Hawks",
+                "teamB": "Magic",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3423/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 00:00:00 +0000",
+                "endTime": "2026/12/20 02:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7236,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Hornets",
+                "teamB": "Trail Blazers",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3414/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/19 23:00:00 +0000",
+                "endTime": "2026/12/20 01:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7237,
+            "title": "NFL",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Eagles",
+                "teamB": "Seahawks",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+                "eventName": "NFL",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/19 22:00:00 +0000",
+                "endTime": "2026/12/20 01:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7238,
+            "title": "NFL",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Bills",
+                "teamB": "Bears",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+                "eventName": "NFL",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 01:20:00 +0000",
+                "endTime": "2026/12/20 04:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7239,
+            "title": "NCAA Division FCS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32200/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "South Dakota State",
+                "teamB": "South Dakota",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/85213/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/296519/image",
+                "eventName": "NCAA Division FCS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/19 21:00:00 +0000",
+                "endTime": "2026/12/20 00:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7240,
+            "title": "NCAA Division II National Championship",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/19690/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Ferris State Bulldogs",
+                "teamB": "Harding Bisons",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/453697/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/453649/image",
+                "eventName": "NCAA Division II National Championship",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/19 21:00:00 +0000",
+                "endTime": "2026/12/20 00:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7241,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Texas",
+                "teamB": "Boise St",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4332/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4279/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/19 20:30:00 +0000",
+                "endTime": "2026/12/19 23:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7242,
+            "title": "NCAA Division FCS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32200/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Montana State",
+                "teamB": "Stephen F. Austin",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/327920/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/296525/image",
+                "eventName": "NCAA Division FCS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 01:00:00 +0000",
+                "endTime": "2026/12/20 04:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7243,
+            "title": "NCAA Division III National Championship",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "UW-Whitewater Warhawks",
+                "teamB": "Wheaton Thunder",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/453880/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/454056/image",
+                "eventName": "NCAA Division III National Championship",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/19 20:00:00 +0000",
+                "endTime": "2026/12/19 23:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7244,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Tennessee",
+                "teamB": "Iowa",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4328/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/19 17:00:00 +0000",
+                "endTime": "2026/12/19 20:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7245,
+            "title": "NCAA Division III National Championship",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/19689/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Cortland Red Dragons",
+                "teamB": "Baldwin Wallace Yellow Jackets",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/453766/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/453870/image",
+                "eventName": "NCAA Division III National Championship",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/19 17:00:00 +0000",
+                "endTime": "2026/12/19 20:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no_link.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7246,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Miami Hurricanes",
+                "teamB": "Texas Tech",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/47357/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4357/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/20 00:30:00 +0000",
+                "endTime": "2026/12/20 03:30:00 +0000"
             },
             "channels_data": [
                 {

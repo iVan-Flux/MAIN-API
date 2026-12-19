@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "08:18:43 PM 19-12-2026",
+    "Last update time": "08:20:49 PM 19-12-2026",
     "Live": "00",
-    "Upcoming": "112",
+    "Upcoming": "113",
     "Finish": "00",
     "events": [
         {
@@ -2710,6 +2710,30 @@
             },
             "channels_data": [
                 {
+                    "title": "FUBO SPORTS ALT",
+                    "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SKY SPORT PL FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                    "logo": "",
+                    "type": 0,
+                    "api": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "LIVE HD",
+                    "link": "https://chatgpt.hereisman.net/playlist/62915/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.50/hls/Q5555AA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
                     "logo": "",
@@ -4410,6 +4434,41 @@
                 {
                     "title": "Link 1",
                     "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7248,
+            "title": "League Two",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/25/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Grimsby",
+                "teamB": "Barnet",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/18/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/77/image",
+                "eventName": "League Two",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/19 15:00:00 +0000",
+                "endTime": "2026/12/19 17:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5kbdl2a8qo/out/v1/fcbf4e11ba58452f8167cf8d10b91f38/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "c21560e788115a7d1e4f294917752106:0758716bf8547d81b3eafbda9352d872",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.50/hls/IVVV.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

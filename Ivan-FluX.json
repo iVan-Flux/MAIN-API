@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "07:42:34 PM 20-12-2026",
+    "Last update time": "07:44:30 PM 20-12-2026",
     "Live": "00",
     "Upcoming": "98",
     "Finish": "00",
@@ -2555,6 +2555,14 @@
                 "endTime": "2026/12/20 16:20:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5p6gao9byf/out/v1/ea5e5b868c2743f282ec3fa694ab47fc/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "cef3cbe910c01d3326646b6226da92f0:51e4443c79c178ec892cbbedb21bd23b",
+                    "tokenApi": ""
+                },
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.50/hls/YFFFAAAQQQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",

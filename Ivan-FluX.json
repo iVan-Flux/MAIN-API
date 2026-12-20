@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "07:24:31 PM 20-12-2026",
+    "Last update time": "07:26:29 PM 20-12-2026",
     "Live": "00",
     "Upcoming": "98",
     "Finish": "00",
@@ -1506,7 +1506,7 @@
             "channels_data": [
                 {
                     "title": "SonyLiv (ENG)",
-                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797809760~acl=/*~id=28063119444777594562361608866889~hmac=5978c2035ce9100de8f15c393bd0db2c0e4cc29a3d09eee6fcfefe1ac3c4297e",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797817662~acl=/*~id=51880722343615404974128426457394~hmac=6f8e4a895f69df5814d051c73d51bd1525476f10141eab505fdce3988796730e",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -1514,7 +1514,15 @@
                 },
                 {
                     "title": "SonyLiv (HIN)",
-                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797809760~acl=/*~id=28063119444777594562361608866889~hmac=5978c2035ce9100de8f15c393bd0db2c0e4cc29a3d09eee6fcfefe1ac3c4297e",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797817662~acl=/*~id=51880722343615404974128426457394~hmac=6f8e4a895f69df5814d051c73d51bd1525476f10141eab505fdce3988796730e",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SonyLiv (MAL)",
+                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797817662~acl=/*~id=51880722343615404974128426457394~hmac=6f8e4a895f69df5814d051c73d51bd1525476f10141eab505fdce3988796730e",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -1522,23 +1530,7 @@
                 },
                 {
                     "title": "SD SERVER",
-                    "link": "http://193.47.62.50/hls/QNNNAAQQQQQAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SonyLiv (ENG)",
-                    "link": "https://dai.google.com/linear/hls/event/HbYHMQi6RayDq1OFZ_-O-Q/master.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SonyLiv (HIN)",
-                    "link": "https://dai.google.com/linear/hls/event/HbYHMQi6RayDq1OFZ_-O-Q/master.m3u8",
+                    "link": "http://193.47.62.50/hls/YFFFAAAQQQA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2429,6 +2421,14 @@
                 "endTime": "2026/12/20 16:20:00 +0000"
             },
             "channels_data": [
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p4vv9tfoeb/out/v1/11a9dd5ccc6c436691a2bd79933fb3a0/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "9ef6b702f0f96ad957cc088caacf37ee:265680536d347d9b29d5bfda186b4339",
+                    "tokenApi": ""
+                },
                 {
                     "title": "HD SERVER",
                     "link": "https://chatgpt.hereisman.net/playlist/63024/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",

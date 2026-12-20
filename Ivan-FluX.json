@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "11:34:26 AM 20-12-2026",
+    "Last update time": "11:36:30 AM 20-12-2026",
     "Live": "00",
-    "Upcoming": "47",
+    "Upcoming": "45",
     "Finish": "00",
     "events": [
         {
@@ -472,66 +472,6 @@
             ]
         },
         {
-            "id": 6697,
-            "title": "One Day International Women",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "WI-W",
-                "teamB": "PAK-W",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/213120/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/187808/image",
-                "eventName": "One Day International Women",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/17 18:00:00 +0000",
-                "endTime": "2026/12/18 02:00:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "FANCODE FHD",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                    "logo": "",
-                    "type": 0,
-                    "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "FANCODE2 FHD",
-                    "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0",
-                    "logo": "",
-                    "type": 0,
-                    "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "TNT SPORTS 3",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd|user-agent=Mozilla/5.0",
-                    "logo": "",
-                    "type": 0,
-                    "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SD SERVER",
-                    "link": "http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": {
-                        "url": "http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8",
-                        "api": "http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8",
-                        "type": "ls",
-                        "link_key": "playback_url",
-                        "default_string": "N8x7Y%m+6n",
-                        "request_type": "get",
-                        "request_body_type": "text",
-                        "ip_api": "https://api.ipify.org/"
-                    }
-                }
-            ]
-        },
-        {
             "id": 6699,
             "title": "One Day International",
             "image": "http://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
@@ -544,8 +484,8 @@
                 "eventName": "One Day International",
                 "isHot": "0",
                 "Status": "Upcoming",
-                "startTime": "2026/12/19 12:00:00 +0000",
-                "endTime": "2026/12/19 21:30:00 +0000"
+                "startTime": "2026/12/22 12:00:00 +0000",
+                "endTime": "2026/12/22 21:30:00 +0000"
             },
             "channels_data": [
                 {
@@ -688,33 +628,6 @@
                     "logo": "",
                     "type": 0,
                     "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7035,
-            "title": "One Day International Women",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "SL-W",
-                "teamB": "AUS-W",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-                "eventName": "One Day International Women",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/20 04:30:00 +0000",
-                "endTime": "2026/12/20 13:30:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "FANCODE FHD",
-                    "link": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
                     "tokenApi": ""
                 }
             ]

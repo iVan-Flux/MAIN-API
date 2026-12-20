@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "06:32:27 PM 20-12-2026",
+    "Last update time": "06:34:39 PM 20-12-2026",
     "Live": "00",
-    "Upcoming": "99",
+    "Upcoming": "98",
     "Finish": "00",
     "events": [
         {
@@ -531,89 +531,6 @@
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.59/hls/AAAA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 6902,
-            "title": "Women's U19 Asia Cup",
-            "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "IND-U19",
-                "teamB": "SL-U19",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-                "eventName": "Women's U19 Asia Cup",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/20 08:30:00 +0000",
-                "endTime": "2026/12/20 13:45:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "WILLOW FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "STARZPLAY FHD",
-                    "link": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "WILLOW ALT",
-                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SonyLiv (Asia)",
-                    "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797797649~acl=/*~id=77368822778234091303874676739049~hmac=75507f97501e95c10f1ce1ae5a2430d93f0e54955d0298117de141d8ad96a257",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "TEN CRICKET FHD",
-                    "link": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "T SPORTS HD",
-                    "link": "https://spchx.bondsplive.site/167590/logosp.webp?&e=.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "T SPORTS HD",
-                    "link": "http://103.209.196.22:84/feed1001/index.m3u8",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "HD SERVER",
-                    "link": "https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2134,8 +2051,8 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no_link.m3u8",
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.50/hls/ZIIIAAAA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
                     "logo": "",
                     "type": 0,
                     "api": "",

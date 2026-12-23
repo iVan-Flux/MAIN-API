@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "09:44:33 PM 23-12-2026",
+    "Last update time": "09:46:33 PM 23-12-2026",
     "Live": "00",
-    "Upcoming": "49",
+    "Upcoming": "44",
     "Finish": "00",
     "events": [
         {
@@ -1644,141 +1644,6 @@
             ]
         },
         {
-            "id": 7319,
-            "title": "Türkiye Kupası",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Bandırmaspor",
-                "teamB": "Gençlerbirliği",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/44320/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/7802/image",
-                "eventName": "Türkiye Kupası",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/23 10:00:00 +0000",
-                "endTime": "2026/12/23 12:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "SD SERVER",
-                    "link": "http://193.47.62.55/hls/JRRRAAAA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7320,
-            "title": "Türkiye Kupası",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Sivasspor",
-                "teamB": "Samsunspor",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
-                "eventName": "Türkiye Kupası",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/23 12:00:00 +0000",
-                "endTime": "2026/12/23 14:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "SD SERVER",
-                    "link": "http://193.47.62.55/hls/JRRRAAAA.m3u8|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7321,
-            "title": "Türkiye Kupası",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Erzurumspor",
-                "teamB": "Antalyaspor",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/55603/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/3056/image",
-                "eventName": "Türkiye Kupası",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/23 13:00:00 +0000",
-                "endTime": "2026/12/23 15:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7322,
-            "title": "Türkiye Kupası",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Karagümrük",
-                "teamB": "Rizespor",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/4954/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/3064/image",
-                "eventName": "Türkiye Kupası",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/23 14:00:00 +0000",
-                "endTime": "2026/12/23 16:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7323,
-            "title": "Türkiye Kupası",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Alanyaspor",
-                "teamB": "1461 Trabzon",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/6362/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/297098/image",
-                "eventName": "Türkiye Kupası",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2026/12/23 16:00:00 +0000",
-                "endTime": "2026/12/23 18:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
             "id": 7324,
             "title": "Saudi Super Cup",
             "image": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
@@ -1796,8 +1661,48 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no.link",
+                    "title": "FOX SPORTS FHD",
+                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "DAZN DE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tvlds7cvri/out/v1/0d0b6c558e0043d3b3e33f4bd67e76c2/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "c42b5b27e94b9251b89b75dc00d68c7c:db0379735f8f8725ad589f6ed373635d",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SportDigital FussBall",
+                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FOX DEPORTES FHD",
+                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FOX SPORTS HD",
+                    "link": "https://chatgpt.hereisman.net/playlist/63337/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.59/hls/kzzzA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc|user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&origin=http://www.fawanews.sc&referer=http://www.fawanews.sc/",
                     "logo": "",
                     "type": 0,
                     "api": "",

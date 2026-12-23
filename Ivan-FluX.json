@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "09:56:47 AM 23-12-2026",
+    "Last update time": "09:58:30 AM 23-12-2026",
     "Live": "00",
-    "Upcoming": "30",
+    "Upcoming": "36",
     "Finish": "00",
     "events": [
         {
@@ -1723,6 +1723,168 @@
                 "Status": "Upcoming",
                 "startTime": "2026/12/23 14:00:00 +0000",
                 "endTime": "2026/12/23 16:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7323,
+            "title": "Türkiye Kupası",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Alanyaspor",
+                "teamB": "1461 Trabzon",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/6362/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/297098/image",
+                "eventName": "Türkiye Kupası",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/23 16:00:00 +0000",
+                "endTime": "2026/12/23 18:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7324,
+            "title": "Saudi Super Cup",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Al-Ahli",
+                "teamB": "Al-Nassr",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+                "eventName": "Saudi Super Cup",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/23 16:00:00 +0000",
+                "endTime": "2026/12/23 18:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7325,
+            "title": "Türkiye Kupası",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Gaziantep",
+                "teamB": "Balıkesirspor",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/5138/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/37687/image",
+                "eventName": "Türkiye Kupası",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/24 10:00:00 +0000",
+                "endTime": "2026/12/24 12:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7326,
+            "title": "Türkiye Kupası",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Keçiörengücü",
+                "teamB": "Kocaelispor",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/6366/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3065/image",
+                "eventName": "Türkiye Kupası",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/24 12:00:00 +0000",
+                "endTime": "2026/12/24 14:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7327,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Kings",
+                "teamB": "Mavericks",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3413/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/24 03:00:00 +0000",
+                "endTime": "2026/12/24 06:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7328,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Knicks",
+                "teamB": "Jazz",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3421/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/24 00:30:00 +0000",
+                "endTime": "2026/12/24 03:30:00 +0000"
             },
             "channels_data": [
                 {

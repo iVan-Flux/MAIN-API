@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "06:54:34 PM 24-12-2026",
+    "Last update time": "06:56:53 PM 24-12-2026",
     "Live": "00",
     "Upcoming": "29",
     "Finish": "00",
@@ -80,6 +80,31 @@
                     "type": 0,
                     "api": "0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f",
                     "tokenApi": ""
+                },
+                {
+                    "title": "WILLOW2 ALT",
+                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "WILLOW HD",
+                    "link": "",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": {
+                        "url": "",
+                        "api": "https://crichd.is/sri-lanka-tour-of-india-2026/india-vs-sri-lanka-2nd-t20i",
+                        "type": "embed",
+                        "link_key": "playback_url",
+                        "default_string": "N8x7Y%m+6n",
+                        "request_type": "get",
+                        "request_body_type": "text",
+                        "ip_api": "https://api.ipify.org/"
+                    }
                 },
                 {
                     "title": "HOTSTAR ENG (IND)",
@@ -160,56 +185,6 @@
                     "type": 0,
                     "api": "",
                     "tokenApi": ""
-                },
-                {
-                    "title": "WILLOW2 FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "WILLOW2 ALT",
-                    "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "FOX CRICKET HD",
-                    "link": "",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": {
-                        "url": "",
-                        "api": "https://rigiy.st/live-tv?ch=fox-sports-503",
-                        "type": "embed",
-                        "link_key": "playback_url",
-                        "default_string": "N8x7Y%m+6n",
-                        "request_type": "get",
-                        "request_body_type": "text",
-                        "ip_api": "https://api.ipify.org/"
-                    }
-                },
-                {
-                    "title": "WILLOW HD",
-                    "link": "",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": {
-                        "url": "",
-                        "api": "https://crichd.is/sri-lanka-tour-of-india-2026/india-vs-sri-lanka-3rd-odi",
-                        "type": "embed",
-                        "link_key": "playback_url",
-                        "default_string": "N8x7Y%m+6n",
-                        "request_type": "get",
-                        "request_body_type": "text",
-                        "ip_api": "https://api.ipify.org/"
-                    }
                 }
             ]
         },

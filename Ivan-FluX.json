@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "08:26:33 PM 26-12-2026",
+    "Last update time": "08:28:31 PM 26-12-2026",
     "Live": "00",
     "Upcoming": "58",
     "Finish": "00",
@@ -2139,8 +2139,24 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no.link",
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0yj34fcf1z/out/v1/9ce3b61d85554af1b728b379a7c380b8/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "2d3233004eae0b1f37014361c91e3fab:913d93a33feea22e91a67f2561540cf1",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HD SERVER",
+                    "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563768_gqzm.m3u8?auth_key=1798297737-0-0-84eebb92fb0e82e68b15873006a65b3d&token=5cc4ff650df5d4f7&device=4&platform=rrty",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.44/hls/QFFF.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

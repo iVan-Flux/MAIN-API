@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "08:32:37 PM 26-12-2026",
+    "Last update time": "08:34:30 PM 26-12-2026",
     "Live": "00",
-    "Upcoming": "59",
+    "Upcoming": "61",
     "Finish": "00",
     "events": [
         {
@@ -2814,6 +2814,76 @@
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.41/hls/D888AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7372,
+            "title": "League Two",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/25/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Salford",
+                "teamB": "Grimsby",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/37998/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/18/image",
+                "eventName": "League Two",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/26 15:00:00 +0000",
+                "endTime": "2026/12/26 17:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7373,
+            "title": "League One",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Peterborough Utd",
+                "teamB": "Wycombe",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/54/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/62/image",
+                "eventName": "League One",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2026/12/26 15:00:00 +0000",
+                "endTime": "2026/12/26 17:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "DAZN SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pqkprarnuj/out/v1/4a0a073cb13340f2a96dac5bdb26ccdd/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "f32a14c5abeecb6908b4c628bf3f03ef:39e9410c9bcdb29cc7d79a33f9331bb5",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "PARAMOUNT+ FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mcj4sjuqjr/out/v1/b86446c19748490eb61d15e864eb6354/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "fbbf5b1ba9838059f51fb69e6f26c253:edf4ad2799eac69f6382814f892bf624",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.41/hls/KFFF.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

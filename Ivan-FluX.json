@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "08:28:31 PM 26-12-2026",
+    "Last update time": "08:31:22 PM 26-12-2026",
     "Live": "00",
     "Upcoming": "58",
     "Finish": "00",
@@ -1808,6 +1808,14 @@
             },
             "channels_data": [
                 {
+                    "title": "FUBO SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmtva6tka0/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "94c3a67072b83ba8d534b07a02847522:0f72e415a5937a8002dff48309d8f40f",
+                    "tokenApi": ""
+                },
+                {
                     "title": "HD SERVER",
                     "link": "https://chatgpt.hereisman.net/playlist/63420/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
                     "logo": "",
@@ -1818,6 +1826,14 @@
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.44/hls/N333A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HD SERVER",
+                    "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558704_gqzm.m3u8?auth_key=1798297365-0-0-571d703857f72e28aaf97319db4ef34a&token=1862732b68ff984f&device=4&platform=rrty",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -1843,6 +1859,14 @@
             },
             "channels_data": [
                 {
+                    "title": "FUBO SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+                    "tokenApi": ""
+                },
+                {
                     "title": "HD SERVER",
                     "link": "https://chatgpt.hereisman.net/playlist/63417/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net",
                     "logo": "",
@@ -1853,6 +1877,14 @@
                 {
                     "title": "SD SERVER",
                     "link": "http://193.47.62.55/hls/N333AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HD SERVER",
+                    "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558826_gqzm.m3u8?auth_key=1798297487-0-0-29f42404682eaa088eecc67b930e3db1&token=c8bae2648bd7f349&device=4&platform=rrty",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -1999,8 +2031,16 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no.link",
+                    "title": "HD SERVER",
+                    "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563777_gqzm.m3u8?auth_key=1798297868-0-0-8016c0b9f0dabfb6f0ece62966765f57&token=d04c72f1bdf7cf55&device=4&platform=rrty",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.59/hls/ORRR.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",

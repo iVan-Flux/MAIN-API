@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "07:46:32 PM 27-12-2026",
+    "Last update time": "07:48:29 PM 27-12-2026",
     "Live": "00",
     "Upcoming": "55",
     "Finish": "00",
@@ -104,6 +104,23 @@
                     "type": 0,
                     "api": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065",
                     "tokenApi": ""
+                },
+                {
+                    "title": "WILLOW HD",
+                    "link": "",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": {
+                        "url": "",
+                        "api": "https://crichd.is/sri-lanka-tour-of-india-2026/india-vs-sri-lanka-3rd-t20i",
+                        "type": "embed",
+                        "link_key": "playback_url",
+                        "default_string": "N8x7Y%m+6n",
+                        "request_type": "get",
+                        "request_body_type": "text",
+                        "ip_api": "https://api.ipify.org/"
+                    }
                 }
             ]
         },

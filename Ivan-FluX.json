@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "11:42:45 PM 27-12-2026",
+    "Last update time": "11:44:47 PM 27-12-2026",
     "Live": "00",
     "Upcoming": "55",
     "Finish": "00",
@@ -1182,10 +1182,10 @@
             "channels_data": [
                 {
                     "title": "REDZONE - WEEK 16",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3vcrspaelo/out/v1/4b0ab5d8d6574e47b578f1d4e97ec096/cenc.mpd",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4u5njvkqen/out/v1/63e56048730d432aa4a9fd2aece4aea9/cenc.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "1e12b6e197572af405ba509abcb5d8c2:35010e0ac1e09b1dccbd343820e84079",
+                    "api": "27d466f9f003e4740e0562796387eb9d:9ccedf23fdd60ed3de38649cf09e25a9",
                     "tokenApi": ""
                 },
                 {
@@ -1202,14 +1202,6 @@
                     "logo": "",
                     "type": 0,
                     "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "REDZONE FHD",
-                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-                    "logo": "",
-                    "type": 0,
-                    "api": "f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857",
                     "tokenApi": ""
                 },
                 {
@@ -1250,6 +1242,14 @@
                     "logo": "",
                     "type": 0,
                     "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "REDZONE FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                    "logo": "",
+                    "type": 0,
+                    "api": "f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857",
                     "tokenApi": ""
                 }
             ]

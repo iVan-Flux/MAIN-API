@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:14:28 PM 28-12-2026",
+    "Last update time": "01:16:31 PM 28-12-2026",
     "Live": "00",
     "Upcoming": "29",
     "Finish": "00",
@@ -288,7 +288,15 @@
             "channels_data": [
                 {
                     "title": "T SPORTS HD",
-                    "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+                    "link": "http://103.209.196.22:84/feed1001/index.m3u8",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "T SPORTS SD",
+                    "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -296,7 +304,7 @@
                 },
                 {
                     "title": "T SPORTS HD",
-                    "link": "http://103.209.196.22:84/feed1001/index.m3u8",
+                    "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
                     "logo": "",
                     "type": 0,
                     "api": "",

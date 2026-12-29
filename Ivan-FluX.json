@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:24:33 AM 30-12-2026",
+    "Last update time": "01:26:35 AM 30-12-2026",
     "Live": "00",
     "Upcoming": "52",
     "Finish": "00",
@@ -1548,11 +1548,20 @@
                 },
                 {
                     "title": "SD SERVER",
-                    "link": "http://193.47.62.50/hls/KGGG.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
+                    "link": "http://38.190.176.179:8089/126/index.m3u8",
                     "logo": "",
                     "type": 0,
                     "api": "",
-                    "tokenApi": ""
+                    "tokenApi": {
+                        "url": "http://38.190.176.179:8089/126/index.m3u8",
+                        "api": "http://38.190.176.179:8089/126/index.m3u8",
+                        "type": "ls",
+                        "link_key": "playback_url",
+                        "default_string": "N8x7Y%m+6n",
+                        "request_type": "get",
+                        "request_body_type": "text",
+                        "ip_api": "https://api.ipify.org/"
+                    }
                 },
                 {
                     "title": "SD SERVER",
@@ -1582,6 +1591,14 @@
             },
             "channels_data": [
                 {
+                    "title": "PEACOCK ENG FHD",
+                    "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/sakrnmxfws/out/v1/cbb68acc9f204b1985e23c377222f6ca/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+                    "logo": "",
+                    "type": 0,
+                    "api": "a3fa8b66d7841394e5ecf04fab482888:70c78f1dfb584ec879be46a0865ab6f2",
+                    "tokenApi": ""
+                },
+                {
                     "title": "FUBO SPORTS",
                     "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
                     "logo": "",
@@ -1598,7 +1615,31 @@
                     "tokenApi": ""
                 },
                 {
-                    "title": "Smooth",
+                    "title": "PREMIER LEAGUE HD",
+                    "link": "https://chatgpt.hereisman.net/playlist/63603/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "HD SERVER",
+                    "link": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8?auth_key=1798575569-0-0-4d63204264a5af01599d18409ca565b8&token=9e53ed709d98aa82&device=4&platform=rrty",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FAST SERVER",
+                    "link": "https://live.vivo155.com/live/hd-en-1-4558751.m3u8?txSecret=1026247ae35264c3992fef80fd5e8cb5&txTime=6B341EBF|Referer=https://player.on7z.com/",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "SD SERVER",
                     "link": "http://c8.vfruitfairy.com/231/index.m3u8",
                     "logo": "",
                     "type": 0,
@@ -1615,7 +1656,7 @@
                     }
                 },
                 {
-                    "title": "Sd link",
+                    "title": "SD SERVER",
                     "link": "http://193.47.62.44/hls/KGGGA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,

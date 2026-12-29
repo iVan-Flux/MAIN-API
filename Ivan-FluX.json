@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:44:33 AM 30-12-2026",
+    "Last update time": "01:46:33 AM 30-12-2026",
     "Live": "00",
     "Upcoming": "52",
     "Finish": "00",
@@ -2129,19 +2129,19 @@
             },
             "channels_data": [
                 {
-                    "title": "FUBO SPORTS",
+                    "title": "FUBO SPORTS FHD",
+                    "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FUBO SPORTS ALT",
                     "link": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0",
                     "logo": "",
                     "type": 0,
                     "api": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "NBC SPORTS FHD",
-                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
-                    "logo": "",
-                    "type": 0,
-                    "api": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e",
                     "tokenApi": ""
                 },
                 {
@@ -2155,6 +2155,14 @@
                 {
                     "title": "USA NETWORK HD",
                     "link": "https://chatgpt.hereisman.net/playlist/63609/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FAST SERVER",
+                    "link": "https://live.vivo155.com/live/hd-en-1-4558737.m3u8?txSecret=45fa5fceb2c4d7697b56ed4c1f1f6937&txTime=6B3427EF|referer=https://player.on7z.com/",
                     "logo": "",
                     "type": 0,
                     "api": "",

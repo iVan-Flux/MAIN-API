@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:12:33 AM 31-12-2026",
+    "Last update time": "01:14:33 AM 31-12-2026",
     "Live": "00",
     "Upcoming": "43",
     "Finish": "00",
@@ -1512,6 +1512,14 @@
                     "logo": "",
                     "type": 0,
                     "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "ARENA 4 PREMIUM FHD",
+                    "link": "https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd?n=",
+                    "logo": "",
+                    "type": 0,
+                    "api": "c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d",
                     "tokenApi": ""
                 },
                 {

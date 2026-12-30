@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "01:02:47 AM 31-12-2026",
+    "Last update time": "01:04:33 AM 31-12-2026",
     "Live": "00",
     "Upcoming": "43",
     "Finish": "00",
@@ -1437,6 +1437,14 @@
                     "logo": "",
                     "type": 0,
                     "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "FOX SPORTS PL",
+                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+                    "logo": "",
+                    "type": 0,
+                    "api": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297",
                     "tokenApi": ""
                 },
                 {

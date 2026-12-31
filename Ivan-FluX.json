@@ -3,7 +3,7 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:48:30 PM 31-12-2026",
+    "Last update time": "10:50:54 PM 31-12-2026",
     "Live": "00",
     "Upcoming": "70",
     "Finish": "00",
@@ -2561,11 +2561,11 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no.link",
+                    "title": "ESPN DEPORTES FHD",
+                    "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
                     "logo": "",
                     "type": 0,
-                    "api": "",
+                    "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
                     "tokenApi": ""
                 }
             ]
@@ -2593,6 +2593,22 @@
                     "logo": "",
                     "type": 0,
                     "api": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "CFB HD",
+                    "link": "https://chatgpt.hereisman.net/playlist/63750/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                },
+                {
+                    "title": "CFB (2)",
+                    "link": "https://chatgpt.hereisman.net/playlist/63751/load-playlist.m3u8|Referer=https://gooz.aapmains.net",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
                     "tokenApi": ""
                 }
             ]

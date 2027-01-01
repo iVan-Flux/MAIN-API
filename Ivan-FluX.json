@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "11:26:28 PM 01-01-2027",
+    "Last update time": "11:28:27 PM 01-01-2027",
     "Live": "00",
-    "Upcoming": "87",
+    "Upcoming": "88",
     "Finish": "00",
     "events": [
         {
@@ -3420,6 +3420,33 @@
                     "logo": "",
                     "type": 0,
                     "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7541,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Georgia Bulldogs",
+                "teamB": "BYU",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/47358/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4330/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/01 21:00:00 +0000",
+                "endTime": "2027/01/02 00:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "TSN SPORTS FHD",
+                    "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+                    "logo": "",
+                    "type": 0,
+                    "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
                     "tokenApi": ""
                 }
             ]

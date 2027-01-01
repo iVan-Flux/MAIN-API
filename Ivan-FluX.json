@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "08:58:26 PM 01-01-2027",
+    "Last update time": "09:01:14 PM 01-01-2027",
     "Live": "00",
-    "Upcoming": "97",
+    "Upcoming": "90",
     "Finish": "00",
     "events": [
         {
@@ -880,19 +880,19 @@
         },
         {
             "id": 5475,
-            "title": "EPL GOAL RUSH",
-            "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
+            "title": "The Golazo Show",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
             "cat": "Football",
             "eventInfo": {
-                "teamA": "EPL GOAL RUSH",
-                "teamB": "EPL GOAL RUSH",
-                "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
-                "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBQuK9f83R-ZR8UuTd9cAuDw0iRlnsA6BktkcSzGtkUarFGjxrwrz87NJ6TgcU5c6uDEYC1rGahGofzkMFFfABHpeLggTOmsG3xQDknM3OjWLgdPBfdDFm0dIEXNUp5tYg_wfLREEuE92_3wUz7Kd-kuJtX8aohww70b_xJA0eGKVVPdPUkdXPTUC-xUA/s1600/1000027519.png",
-                "eventName": "EPL GOAL RUSH",
+                "teamA": "The Golazo Show",
+                "teamB": "The Golazo Show",
+                "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+                "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+                "eventName": "The Golazo Show",
                 "isHot": "0",
                 "Status": "Upcoming",
-                "startTime": "2026/12/05 14:55:00 +0000",
-                "endTime": "2026/12/05 17:20:00 +0000"
+                "startTime": "2027/01/01 15:00:00 +0000",
+                "endTime": "2027/01/01 17:20:00 +0000"
             },
             "channels_data": [
                 {
@@ -1852,203 +1852,6 @@
                 "teamB": "Leicester",
                 "teamAFlag": "https://img.sofascore.com/api/v1/team/62/image",
                 "teamBFlag": "https://img.sofascore.com/api/v1/team/31/image",
-                "eventName": "League One",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2027/01/01 15:00:00 +0000",
-                "endTime": "2027/01/01 17:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7468,
-            "title": "League One",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Reading",
-                "teamB": "MK Dons",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/28/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/4/image",
-                "eventName": "League One",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2027/01/01 15:00:00 +0000",
-                "endTime": "2027/01/01 17:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7469,
-            "title": "League One",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Leyton Orient",
-                "teamB": "Oxford Utd",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/83/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/95/image",
-                "eventName": "League One",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2027/01/01 15:00:00 +0000",
-                "endTime": "2027/01/01 17:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7470,
-            "title": "League One",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Bromley",
-                "teamB": "Stevenage",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/180/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/133/image",
-                "eventName": "League One",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2027/01/01 15:00:00 +0000",
-                "endTime": "2027/01/01 17:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7471,
-            "title": "League One",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Blackpool",
-                "teamB": "Doncaster",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/67/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/84/image",
-                "eventName": "League One",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2027/01/01 15:00:00 +0000",
-                "endTime": "2027/01/01 17:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7472,
-            "title": "League One",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Wimbledon",
-                "teamB": "Peterborough Utd",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/23957/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/54/image",
-                "eventName": "League One",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2027/01/01 15:00:00 +0000",
-                "endTime": "2027/01/01 17:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7473,
-            "title": "League One",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Barnsley",
-                "teamB": "Notts County",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/23/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/56/image",
-                "eventName": "League One",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2027/01/01 15:00:00 +0000",
-                "endTime": "2027/01/01 17:20:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "HD SERVER",
-                    "link": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563795_gqzm.m3u8?auth_key=1798818795-0-0-8ee482a3afed90ad9ba9223d258689b8&token=f9d55730c918705b&device=4&platform=rrty",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                },
-                {
-                    "title": "SD SERVER",
-                    "link": "http://193.47.62.50/hls/IBBB.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7474,
-            "title": "League One",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
-            "cat": "Football",
-            "eventInfo": {
-                "teamA": "Wigan",
-                "teamB": "Bradford",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/49/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/22/image",
                 "eventName": "League One",
                 "isHot": "0",
                 "Status": "Upcoming",

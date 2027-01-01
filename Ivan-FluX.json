@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "03:18:46 AM 02-01-2027",
+    "Last update time": "03:20:47 AM 02-01-2027",
     "Live": "00",
-    "Upcoming": "76",
+    "Upcoming": "80",
     "Finish": "00",
     "events": [
         {
@@ -2899,6 +2899,114 @@
                 "Status": "Upcoming",
                 "startTime": "2027/01/14 14:00:00 +0000",
                 "endTime": "2027/01/14 23:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7547,
+            "title": "One Day International",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "NZ",
+                "teamB": "SL",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187756/image",
+                "eventName": "One Day International",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/15 22:00:00 +0000",
+                "endTime": "2027/01/16 07:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7548,
+            "title": "SA20 league",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/19635/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "SEC",
+                "teamB": "PC",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/456850/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/456851/image",
+                "eventName": "SA20 league",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/17 13:30:00 +0000",
+                "endTime": "2027/01/17 23:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7549,
+            "title": "One Day International",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "PAK",
+                "teamB": "IRE",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187754/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187766/image",
+                "eventName": "One Day International",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/20 04:30:00 +0000",
+                "endTime": "2027/01/20 14:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7550,
+            "title": "Border-Gavaskar Trophy",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/19776/image/dark",
+            "cat": "Cricket",
+            "eventInfo": {
+                "teamA": "IND",
+                "teamB": "AUS",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187765/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+                "eventName": "Border-Gavaskar Trophy",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/21 04:00:00 +0000",
+                "endTime": "2027/01/21 13:30:00 +0000"
             },
             "channels_data": [
                 {

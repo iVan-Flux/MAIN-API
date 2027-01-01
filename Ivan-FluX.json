@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:06:26 AM 01-01-2027",
+    "Last update time": "10:08:28 AM 01-01-2027",
     "Live": "00",
-    "Upcoming": "74",
+    "Upcoming": "86",
     "Finish": "00",
     "events": [
         {
@@ -2741,6 +2741,330 @@
                 "Status": "Upcoming",
                 "startTime": "2027/01/02 17:30:00 +0000",
                 "endTime": "2027/01/02 19:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7513,
+            "title": "LaLiga",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Real Sociedad",
+                "teamB": "Osasuna",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2824/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
+                "eventName": "LaLiga",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 17:30:00 +0000",
+                "endTime": "2027/01/02 19:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7514,
+            "title": "LaLiga 2",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Valladolid",
+                "teamB": "Burgos",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2831/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
+                "eventName": "LaLiga 2",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 17:30:00 +0000",
+                "endTime": "2027/01/02 19:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7515,
+            "title": "LaLiga",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Espanyol",
+                "teamB": "Barcelona",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2814/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2817/image",
+                "eventName": "LaLiga",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 20:00:00 +0000",
+                "endTime": "2027/01/02 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7516,
+            "title": "Serie A",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Monza",
+                "teamB": "Milan",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2729/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2692/image",
+                "eventName": "Serie A",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 19:45:00 +0000",
+                "endTime": "2027/01/02 22:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7517,
+            "title": "Ligue 1",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Troyes",
+                "teamB": "Rennes",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1652/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1658/image",
+                "eventName": "Ligue 1",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 20:00:00 +0000",
+                "endTime": "2027/01/02 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7518,
+            "title": "Ligue 1",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Monaco",
+                "teamB": "Nice",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1661/image",
+                "eventName": "Ligue 1",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 20:00:00 +0000",
+                "endTime": "2027/01/02 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7519,
+            "title": "Ligue 1",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Lorient",
+                "teamB": "Auxerre",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1656/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
+                "eventName": "Ligue 1",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 20:00:00 +0000",
+                "endTime": "2027/01/02 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7520,
+            "title": "Serie A",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Monza",
+                "teamB": "Milan",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2729/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2692/image",
+                "eventName": "Serie A",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 19:45:00 +0000",
+                "endTime": "2027/01/02 22:05:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7521,
+            "title": "Ligue 1",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Toulouse",
+                "teamB": "Angers",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/1681/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
+                "eventName": "Ligue 1",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 20:00:00 +0000",
+                "endTime": "2027/01/02 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7522,
+            "title": "LaLiga 2",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Granada",
+                "teamB": "Almería",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/33779/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2858/image",
+                "eventName": "LaLiga 2",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 20:00:00 +0000",
+                "endTime": "2027/01/02 22:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7523,
+            "title": "Serie A",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Inter",
+                "teamB": "Sassuolo",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2793/image",
+                "eventName": "Serie A",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/03 11:30:00 +0000",
+                "endTime": "2027/01/03 13:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7524,
+            "title": "A-League Men",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+            "cat": "Football",
+            "eventInfo": {
+                "teamA": "Melbourne Victory",
+                "teamB": "Perth Glory",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/5970/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/2945/image",
+                "eventName": "A-League Men",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/03 06:00:00 +0000",
+                "endTime": "2027/01/03 08:20:00 +0000"
             },
             "channels_data": [
                 {

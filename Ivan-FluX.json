@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "06:06:28 PM 01-01-2027",
+    "Last update time": "06:08:27 PM 01-01-2027",
     "Live": "00",
-    "Upcoming": "98",
+    "Upcoming": "97",
     "Finish": "00",
     "events": [
         {
@@ -200,15 +200,15 @@
             "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
             "cat": "Cricket",
             "eventInfo": {
-                "teamA": "HEA",
-                "teamB": "HUR",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+                "teamA": "THU",
+                "teamB": "SCO",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
                 "eventName": "Big Bash League",
                 "isHot": "0",
                 "Status": "Upcoming",
-                "startTime": "2027/01/01 08:15:00 +0000",
-                "endTime": "2027/01/01 12:50:00 +0000"
+                "startTime": "2027/01/02 08:15:00 +0000",
+                "endTime": "2027/01/02 12:50:00 +0000"
             },
             "channels_data": [
                 {
@@ -1432,8 +1432,8 @@
             },
             "channels_data": [
                 {
-                    "title": "Link 1",
-                    "link": "https://no.link",
+                    "title": "SD SERVER",
+                    "link": "http://193.47.62.55/hls/BSSSAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc",
                     "logo": "",
                     "type": 0,
                     "api": "",
@@ -2104,33 +2104,6 @@
                 "Status": "Upcoming",
                 "startTime": "2027/01/02 11:30:00 +0000",
                 "endTime": "2027/01/02 13:50:00 +0000"
-            },
-            "channels_data": [
-                {
-                    "title": "Link 1",
-                    "link": "https://no.link",
-                    "logo": "",
-                    "type": 0,
-                    "api": "",
-                    "tokenApi": ""
-                }
-            ]
-        },
-        {
-            "id": 7494,
-            "title": "Big Bash League",
-            "image": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-            "cat": "Cricket",
-            "eventInfo": {
-                "teamA": "THU",
-                "teamB": "SCO",
-                "teamAFlag": "https://img.sofascore.com/api/v1/team/187758/image",
-                "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-                "eventName": "Big Bash League",
-                "isHot": "0",
-                "Status": "Upcoming",
-                "startTime": "2027/01/02 08:15:00 +0000",
-                "endTime": "2027/01/02 17:45:00 +0000"
             },
             "channels_data": [
                 {

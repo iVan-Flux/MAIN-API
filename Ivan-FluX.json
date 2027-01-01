@@ -3,9 +3,9 @@
     "AUTHOR": "iVan_FluX",
     "CONTACT (OWNER)": "https://t.me/iVan_flux",
     "TELEGRAM CHANNEL": "https://t.me/api_hub_by_ivan",
-    "Last update time": "10:36:29 AM 01-01-2027",
+    "Last update time": "10:38:46 AM 01-01-2027",
     "Live": "00",
-    "Upcoming": "84",
+    "Upcoming": "100",
     "Finish": "00",
     "events": [
         {
@@ -2955,6 +2955,438 @@
                 "Status": "Upcoming",
                 "startTime": "2027/01/03 06:00:00 +0000",
                 "endTime": "2027/01/03 08:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7525,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Jazz",
+                "teamB": "Celtics",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 02:30:00 +0000",
+                "endTime": "2027/01/02 05:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7526,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Rockets",
+                "teamB": "Mavericks",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3412/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 01:30:00 +0000",
+                "endTime": "2027/01/02 04:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7527,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Bucks",
+                "teamB": "76ers",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 01:00:00 +0000",
+                "endTime": "2027/01/02 04:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7528,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Wizards",
+                "teamB": "Spurs",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/01 22:00:00 +0000",
+                "endTime": "2027/01/02 01:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7529,
+            "title": "NBA G League",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/1580/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "W. Knicks",
+                "teamB": "Osceola Magic",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/186344/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/270117/image",
+                "eventName": "NBA G League",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/01 20:00:00 +0000",
+                "endTime": "2027/01/01 23:00:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7530,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Raptors",
+                "teamB": "Clippers",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3433/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3425/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 00:30:00 +0000",
+                "endTime": "2027/01/02 03:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7531,
+            "title": "NBA",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+            "cat": "Basketball",
+            "eventInfo": {
+                "teamA": "Pistons",
+                "teamB": "Magic",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/3424/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
+                "eventName": "NBA",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 00:30:00 +0000",
+                "endTime": "2027/01/02 03:30:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7532,
+            "title": "NFL",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Chargers",
+                "teamB": "Chiefs",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+                "eventName": "NFL",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/03 01:00:00 +0000",
+                "endTime": "2027/01/03 04:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7533,
+            "title": "NFL",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Jaguars",
+                "teamB": "Commanders",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+                "eventName": "NFL",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 21:30:00 +0000",
+                "endTime": "2027/01/03 01:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7534,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Wisconsin",
+                "teamB": "Oklahoma",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4301/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/47360/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 17:00:00 +0000",
+                "endTime": "2027/01/02 20:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7535,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Louisiana Tech",
+                "teamB": "Memphis",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4304/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4319/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 20:30:00 +0000",
+                "endTime": "2027/01/03 00:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7536,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Georgia Bulldogs",
+                "teamB": "BYU",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/47358/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4330/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/01 21:00:00 +0000",
+                "endTime": "2027/01/02 00:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7537,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "North Dakota State",
+                "teamB": "Ohio",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/347100/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4350/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 21:30:00 +0000",
+                "endTime": "2027/01/03 01:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7538,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "LSU Tigers",
+                "teamB": "Iowa State",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4284/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4374/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/03 00:30:00 +0000",
+                "endTime": "2027/01/03 04:20:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7539,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Wake Forest",
+                "teamB": "Texas",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4327/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4332/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/02 01:00:00 +0000",
+                "endTime": "2027/01/02 04:50:00 +0000"
+            },
+            "channels_data": [
+                {
+                    "title": "Link 1",
+                    "link": "https://no.link",
+                    "logo": "",
+                    "type": 0,
+                    "api": "",
+                    "tokenApi": ""
+                }
+            ]
+        },
+        {
+            "id": 7540,
+            "title": "NCAA Division FBS",
+            "image": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+            "cat": "American football",
+            "eventInfo": {
+                "teamA": "Notre Dame",
+                "teamB": "Iowa",
+                "teamAFlag": "https://img.sofascore.com/api/v1/team/4372/image",
+                "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
+                "eventName": "NCAA Division FBS",
+                "isHot": "0",
+                "Status": "Upcoming",
+                "startTime": "2027/01/01 17:00:00 +0000",
+                "endTime": "2027/01/01 20:50:00 +0000"
             },
             "channels_data": [
                 {
